@@ -13,7 +13,9 @@ pub struct Services {
 impl Services {
     pub(crate) fn new(inner: Arc<ClientInner>) -> Self {
         Self {
-            draftkings: DraftkingsApi { inner: Arc::clone(&inner) },
+            draftkings: DraftkingsApi {
+                inner: Arc::clone(&inner),
+            },
         }
     }
 }
@@ -298,11 +300,7 @@ impl DraftkingsApi {
 
     pub async fn dfs_guide(&self, params: DraftkingsDfsGuideParams) -> Result<ApiResponse, Error> {
         self.inner
-            .call(
-                "draftkings-dfs-guide",
-                &params,
-                RequestOptions::default(),
-            )
+            .call("draftkings-dfs-guide", &params, RequestOptions::default())
             .await
     }
 
@@ -337,11 +335,7 @@ impl DraftkingsApi {
         params: DraftkingsDfsSportsParams,
     ) -> Result<ApiResponse, Error> {
         self.inner
-            .call(
-                "draftkings-dfs-sports",
-                &params,
-                RequestOptions::default(),
-            )
+            .call("draftkings-dfs-sports", &params, RequestOptions::default())
             .await
     }
 
@@ -350,11 +344,7 @@ impl DraftkingsApi {
         params: DraftkingsPick6RulesParams,
     ) -> Result<ApiResponse, Error> {
         self.inner
-            .call(
-                "draftkings-pick6-rules",
-                &params,
-                RequestOptions::default(),
-            )
+            .call("draftkings-pick6-rules", &params, RequestOptions::default())
             .await
     }
 
@@ -464,11 +454,7 @@ impl DraftkingsApi {
 
     pub async fn event(&self, params: DraftkingsEventParams) -> Result<ApiResponse, Error> {
         self.inner
-            .call(
-                "draftkings-event",
-                &params,
-                RequestOptions::default(),
-            )
+            .call("draftkings-event", &params, RequestOptions::default())
             .await
     }
 
@@ -513,11 +499,7 @@ impl DraftkingsApi {
 
     pub async fn futures(&self, params: DraftkingsFuturesParams) -> Result<ApiResponse, Error> {
         self.inner
-            .call(
-                "draftkings-futures",
-                &params,
-                RequestOptions::default(),
-            )
+            .call("draftkings-futures", &params, RequestOptions::default())
             .await
     }
 
@@ -536,31 +518,19 @@ impl DraftkingsApi {
 
     pub async fn leagues(&self, params: DraftkingsLeaguesParams) -> Result<ApiResponse, Error> {
         self.inner
-            .call(
-                "draftkings-leagues",
-                &params,
-                RequestOptions::default(),
-            )
+            .call("draftkings-leagues", &params, RequestOptions::default())
             .await
     }
 
     pub async fn live(&self, params: DraftkingsLiveParams) -> Result<ApiResponse, Error> {
         self.inner
-            .call(
-                "draftkings-live",
-                &params,
-                RequestOptions::default(),
-            )
+            .call("draftkings-live", &params, RequestOptions::default())
             .await
     }
 
     pub async fn odds(&self, params: DraftkingsOddsParams) -> Result<ApiResponse, Error> {
         self.inner
-            .call(
-                "draftkings-odds",
-                &params,
-                RequestOptions::default(),
-            )
+            .call("draftkings-odds", &params, RequestOptions::default())
             .await
     }
 
@@ -569,32 +539,19 @@ impl DraftkingsApi {
         params: DraftkingsQuickLinksParams,
     ) -> Result<ApiResponse, Error> {
         self.inner
-            .call(
-                "draftkings-quick-links",
-                &params,
-                RequestOptions::default(),
-            )
+            .call("draftkings-quick-links", &params, RequestOptions::default())
             .await
     }
 
     pub async fn team(&self, params: DraftkingsTeamParams) -> Result<ApiResponse, Error> {
         self.inner
-            .call(
-                "draftkings-team",
-                &params,
-                RequestOptions::default(),
-            )
+            .call("draftkings-team", &params, RequestOptions::default())
             .await
     }
 
     pub async fn teams(&self, params: DraftkingsTeamsParams) -> Result<ApiResponse, Error> {
         self.inner
-            .call(
-                "draftkings-teams",
-                &params,
-                RequestOptions::default(),
-            )
+            .call("draftkings-teams", &params, RequestOptions::default())
             .await
     }
-
 }
