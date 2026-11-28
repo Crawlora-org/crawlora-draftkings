@@ -222,14 +222,26 @@ impl DraftkingsApi {
         &self,
         params: DraftkingsCasinoDirectoryParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("draftkings-casino-directory", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "draftkings-casino-directory",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn casino_slots_guide(
         &self,
         params: DraftkingsCasinoSlotsGuideParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("draftkings-casino-slots-guide", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "draftkings-casino-slots-guide",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn casino_slots_categories(
@@ -275,11 +287,23 @@ impl DraftkingsApi {
         &self,
         params: DraftkingsDfsGlossaryParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("draftkings-dfs-glossary", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "draftkings-dfs-glossary",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn dfs_guide(&self, params: DraftkingsDfsGuideParams) -> Result<ApiResponse, Error> {
-        self.inner.call("draftkings-dfs-guide", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "draftkings-dfs-guide",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn dfs_nfl_best_ball_featured_contests(
@@ -312,28 +336,52 @@ impl DraftkingsApi {
         &self,
         params: DraftkingsDfsSportsParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("draftkings-dfs-sports", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "draftkings-dfs-sports",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn pick6_rules(
         &self,
         params: DraftkingsPick6RulesParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("draftkings-pick6-rules", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "draftkings-pick6-rules",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn pick6_rule_page(
         &self,
         params: DraftkingsPick6RulePageParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("draftkings-pick6-rule-page", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "draftkings-pick6-rule-page",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn pick6_sports(
         &self,
         params: DraftkingsPick6SportsParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("draftkings-pick6-sports", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "draftkings-pick6-sports",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn predictions_availability(
@@ -366,91 +414,187 @@ impl DraftkingsApi {
         &self,
         params: DraftkingsPredictionsRulesParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("draftkings-predictions-rules", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "draftkings-predictions-rules",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn racing_race_info(
         &self,
         params: DraftkingsRacingRaceInfoParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("draftkings-racing-race-info", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "draftkings-racing-race-info",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn racing_schedule(
         &self,
         params: DraftkingsRacingScheduleParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("draftkings-racing-schedule", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "draftkings-racing-schedule",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn racing_tracks(
         &self,
         params: DraftkingsRacingTracksParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("draftkings-racing-tracks", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "draftkings-racing-tracks",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn event(&self, params: DraftkingsEventParams) -> Result<ApiResponse, Error> {
-        self.inner.call("draftkings-event", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "draftkings-event",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn event_context(
         &self,
         params: DraftkingsEventContextParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("draftkings-event-context", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "draftkings-event-context",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn event_markets(
         &self,
         params: DraftkingsEventMarketsParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("draftkings-event-markets", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "draftkings-event-markets",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn featured_leagues(
         &self,
         params: DraftkingsFeaturedLeaguesParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("draftkings-featured-leagues", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "draftkings-featured-leagues",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn futures(&self, params: DraftkingsFuturesParams) -> Result<ApiResponse, Error> {
-        self.inner.call("draftkings-futures", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "draftkings-futures",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn league_events(
         &self,
         params: DraftkingsLeagueEventsParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("draftkings-league-events", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "draftkings-league-events",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn leagues(&self, params: DraftkingsLeaguesParams) -> Result<ApiResponse, Error> {
-        self.inner.call("draftkings-leagues", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "draftkings-leagues",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn live(&self, params: DraftkingsLiveParams) -> Result<ApiResponse, Error> {
-        self.inner.call("draftkings-live", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "draftkings-live",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn odds(&self, params: DraftkingsOddsParams) -> Result<ApiResponse, Error> {
-        self.inner.call("draftkings-odds", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "draftkings-odds",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn quick_links(
         &self,
         params: DraftkingsQuickLinksParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("draftkings-quick-links", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "draftkings-quick-links",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn team(&self, params: DraftkingsTeamParams) -> Result<ApiResponse, Error> {
-        self.inner.call("draftkings-team", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "draftkings-team",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn teams(&self, params: DraftkingsTeamsParams) -> Result<ApiResponse, Error> {
-        self.inner.call("draftkings-teams", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "draftkings-teams",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
 }
