@@ -17,13 +17,25 @@ pub struct ModelAppResponse {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelCasinoCasinoCleopatraGuideResponse {
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
-    #[serde(rename = "section_count", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "section_count",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub section_count: Option<i64>,
     #[serde(rename = "sections", default, skip_serializing_if = "Option::is_none")]
     pub sections: Option<Vec<ModelCasinoCasinoSlotsGuideSection>>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
     #[serde(flatten)]
     pub additional: BTreeMap<String, Value>,
@@ -33,11 +45,19 @@ pub struct ModelCasinoCasinoCleopatraGuideResponse {
 pub struct ModelCasinoCasinoDirectoryResponse {
     #[serde(rename = "count", default, skip_serializing_if = "Option::is_none")]
     pub count: Option<i64>,
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
     #[serde(rename = "links", default, skip_serializing_if = "Option::is_none")]
     pub links: Option<Vec<ModelCasinoCasinoLink>>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
     #[serde(flatten)]
     pub additional: BTreeMap<String, Value>,
@@ -55,13 +75,29 @@ pub struct ModelCasinoCasinoLink {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelCasinoCasinoSlotsCategoriesResponse {
-    #[serde(rename = "categories", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "categories",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub categories: Option<Vec<ModelCasinoCasinoSlotsCategory>>,
-    #[serde(rename = "category_count", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "category_count",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub category_count: Option<i64>,
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
     #[serde(flatten)]
     pub additional: BTreeMap<String, Value>,
@@ -69,7 +105,11 @@ pub struct ModelCasinoCasinoSlotsCategoriesResponse {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelCasinoCasinoSlotsCategory {
-    #[serde(rename = "category_id", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "category_id",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub category_id: Option<String>,
     #[serde(rename = "kind", default, skip_serializing_if = "Option::is_none")]
     pub kind: Option<String>,
@@ -81,13 +121,25 @@ pub struct ModelCasinoCasinoSlotsCategory {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelCasinoCasinoSlotsGuideResponse {
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
-    #[serde(rename = "section_count", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "section_count",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub section_count: Option<i64>,
     #[serde(rename = "sections", default, skip_serializing_if = "Option::is_none")]
     pub sections: Option<Vec<ModelCasinoCasinoSlotsGuideSection>>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
     #[serde(flatten)]
     pub additional: BTreeMap<String, Value>,
@@ -105,13 +157,25 @@ pub struct ModelCasinoCasinoSlotsGuideSection {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelCasinoCasinoWheelOfFortuneGuideResponse {
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
-    #[serde(rename = "section_count", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "section_count",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub section_count: Option<i64>,
     #[serde(rename = "sections", default, skip_serializing_if = "Option::is_none")]
     pub sections: Option<Vec<ModelCasinoCasinoSlotsGuideSection>>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
     #[serde(flatten)]
     pub additional: BTreeMap<String, Value>,
@@ -179,7 +243,11 @@ pub struct ModelCasinoCasinoWheelOfFortuneGuideResponseDoc {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelDfsDfscontestType {
-    #[serde(rename = "description", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "description",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub description: Option<String>,
     #[serde(rename = "name", default, skip_serializing_if = "Option::is_none")]
     pub name: Option<String>,
@@ -189,11 +257,23 @@ pub struct ModelDfsDfscontestType {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelDfsDfsglossaryResponse {
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
-    #[serde(rename = "term_count", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "term_count",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub term_count: Option<i64>,
     #[serde(rename = "terms", default, skip_serializing_if = "Option::is_none")]
     pub terms: Option<Vec<ModelDfsDfsglossaryTerm>>,
@@ -203,7 +283,11 @@ pub struct ModelDfsDfsglossaryResponse {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelDfsDfsglossaryTerm {
-    #[serde(rename = "definition", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "definition",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub definition: Option<String>,
     #[serde(rename = "term", default, skip_serializing_if = "Option::is_none")]
     pub term: Option<String>,
@@ -213,17 +297,41 @@ pub struct ModelDfsDfsglossaryTerm {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelDfsDfsguideResponse {
-    #[serde(rename = "contest_type_count", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "contest_type_count",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub contest_type_count: Option<i64>,
-    #[serde(rename = "contest_types", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "contest_types",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub contest_types: Option<Vec<ModelDfsDfscontestType>>,
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
-    #[serde(rename = "sport_page_count", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "sport_page_count",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub sport_page_count: Option<i64>,
-    #[serde(rename = "sport_pages", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "sport_pages",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub sport_pages: Option<Vec<ModelDfsDfssportPage>>,
     #[serde(flatten)]
     pub additional: BTreeMap<String, Value>,
@@ -231,13 +339,25 @@ pub struct ModelDfsDfsguideResponse {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelDfsDfsnflbestBallContest {
-    #[serde(rename = "entry_fee_label", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "entry_fee_label",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub entry_fee_label: Option<String>,
-    #[serde(rename = "maximum_entries", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "maximum_entries",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub maximum_entries: Option<i64>,
     #[serde(rename = "name", default, skip_serializing_if = "Option::is_none")]
     pub name: Option<String>,
-    #[serde(rename = "top_prize_label", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "top_prize_label",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub top_prize_label: Option<String>,
     #[serde(flatten)]
     pub additional: BTreeMap<String, Value>,
@@ -245,15 +365,27 @@ pub struct ModelDfsDfsnflbestBallContest {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelDfsDfsnflbestBallContestsResponse {
-    #[serde(rename = "contest_count", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "contest_count",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub contest_count: Option<i64>,
     #[serde(rename = "contests", default, skip_serializing_if = "Option::is_none")]
     pub contests: Option<Vec<ModelDfsDfsnflbestBallContest>>,
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
     #[serde(rename = "season", default, skip_serializing_if = "Option::is_none")]
     pub season: Option<i64>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
     #[serde(flatten)]
     pub additional: BTreeMap<String, Value>,
@@ -261,17 +393,37 @@ pub struct ModelDfsDfsnflbestBallContestsResponse {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelDfsDfsrulesAndScoringResponse {
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
-    #[serde(rename = "game_type_count", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "game_type_count",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub game_type_count: Option<i64>,
     #[serde(rename = "overview", default, skip_serializing_if = "Option::is_none")]
     pub overview: Option<ModelDfsDfsscoringRule>,
-    #[serde(rename = "rule_count", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "rule_count",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub rule_count: Option<i64>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
-    #[serde(rename = "sport_count", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "sport_count",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub sport_count: Option<i64>,
     #[serde(rename = "sports", default, skip_serializing_if = "Option::is_none")]
     pub sports: Option<Vec<ModelDfsDfsrulesSport>>,
@@ -285,13 +437,21 @@ pub struct ModelDfsDfsrulesSport {
     pub id: Option<i64>,
     #[serde(rename = "name", default, skip_serializing_if = "Option::is_none")]
     pub name: Option<String>,
-    #[serde(rename = "rule_count", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "rule_count",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub rule_count: Option<i64>,
     #[serde(rename = "rules", default, skip_serializing_if = "Option::is_none")]
     pub rules: Option<Vec<ModelDfsDfsscoringRule>>,
     #[serde(rename = "slug", default, skip_serializing_if = "Option::is_none")]
     pub slug: Option<String>,
-    #[serde(rename = "sort_order", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "sort_order",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub sort_order: Option<i64>,
     #[serde(flatten)]
     pub additional: BTreeMap<String, Value>,
@@ -299,17 +459,33 @@ pub struct ModelDfsDfsrulesSport {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelDfsDfsscoringRule {
-    #[serde(rename = "content_html", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "content_html",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub content_html: Option<String>,
-    #[serde(rename = "content_text", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "content_text",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub content_text: Option<String>,
-    #[serde(rename = "game_types", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "game_types",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub game_types: Option<Vec<i64>>,
     #[serde(rename = "name", default, skip_serializing_if = "Option::is_none")]
     pub name: Option<String>,
     #[serde(rename = "slug", default, skip_serializing_if = "Option::is_none")]
     pub slug: Option<String>,
-    #[serde(rename = "sort_order", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "sort_order",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub sort_order: Option<i64>,
     #[serde(flatten)]
     pub additional: BTreeMap<String, Value>,
@@ -319,17 +495,37 @@ pub struct ModelDfsDfsscoringRule {
 pub struct ModelDfsDfssport {
     #[serde(rename = "full_name", default, skip_serializing_if = "Option::is_none")]
     pub full_name: Option<String>,
-    #[serde(rename = "has_public_contests", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "has_public_contests",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub has_public_contests: Option<bool>,
     #[serde(rename = "id", default, skip_serializing_if = "Option::is_none")]
     pub id: Option<i64>,
-    #[serde(rename = "is_enabled", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "is_enabled",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub is_enabled: Option<bool>,
-    #[serde(rename = "region_full_name", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "region_full_name",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub region_full_name: Option<String>,
-    #[serde(rename = "sort_order", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "sort_order",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub sort_order: Option<i64>,
-    #[serde(rename = "sport_code", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "sport_code",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub sport_code: Option<String>,
     #[serde(flatten)]
     pub additional: BTreeMap<String, Value>,
@@ -349,11 +545,23 @@ pub struct ModelDfsDfssportPage {
 pub struct ModelDfsDfssportsResponse {
     #[serde(rename = "count", default, skip_serializing_if = "Option::is_none")]
     pub count: Option<i64>,
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
-    #[serde(rename = "region_code", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "region_code",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub region_code: Option<String>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
     #[serde(rename = "sports", default, skip_serializing_if = "Option::is_none")]
     pub sports: Option<Vec<ModelDfsDfssport>>,
@@ -423,15 +631,27 @@ pub struct ModelDfsDfsSportsResponseDoc {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelPick6Pick6RuleDetailResponse {
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
-    #[serde(rename = "section_count", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "section_count",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub section_count: Option<i64>,
     #[serde(rename = "sections", default, skip_serializing_if = "Option::is_none")]
     pub sections: Option<Vec<ModelPick6Pick6RuleSection>>,
     #[serde(rename = "slug", default, skip_serializing_if = "Option::is_none")]
     pub slug: Option<String>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
     #[serde(rename = "sport", default, skip_serializing_if = "Option::is_none")]
     pub sport: Option<String>,
@@ -441,7 +661,11 @@ pub struct ModelPick6Pick6RuleDetailResponse {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelPick6Pick6RulePage {
-    #[serde(rename = "detail_endpoint_supported", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "detail_endpoint_supported",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub detail_endpoint_supported: Option<bool>,
     #[serde(rename = "slug", default, skip_serializing_if = "Option::is_none")]
     pub slug: Option<String>,
@@ -465,17 +689,37 @@ pub struct ModelPick6Pick6RuleSection {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelPick6Pick6RulesResponse {
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
-    #[serde(rename = "rule_page_count", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "rule_page_count",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub rule_page_count: Option<i64>,
-    #[serde(rename = "rule_pages", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "rule_pages",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub rule_pages: Option<Vec<ModelPick6Pick6RulePage>>,
-    #[serde(rename = "section_count", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "section_count",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub section_count: Option<i64>,
     #[serde(rename = "sections", default, skip_serializing_if = "Option::is_none")]
     pub sections: Option<Vec<ModelPick6Pick6RuleSection>>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
     #[serde(rename = "sport", default, skip_serializing_if = "Option::is_none")]
     pub sport: Option<String>,
@@ -485,11 +729,19 @@ pub struct ModelPick6Pick6RulesResponse {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelPick6Pick6Sport {
-    #[serde(rename = "has_help_center_link", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "has_help_center_link",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub has_help_center_link: Option<bool>,
     #[serde(rename = "name", default, skip_serializing_if = "Option::is_none")]
     pub name: Option<String>,
-    #[serde(rename = "sport_code", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "sport_code",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub sport_code: Option<String>,
     #[serde(rename = "url", default, skip_serializing_if = "Option::is_none")]
     pub url: Option<String>,
@@ -509,19 +761,47 @@ pub struct ModelPick6Pick6SportCategory {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelPick6Pick6SportsResponse {
-    #[serde(rename = "categories", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "categories",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub categories: Option<Vec<ModelPick6Pick6SportCategory>>,
-    #[serde(rename = "category_count", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "category_count",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub category_count: Option<i64>,
-    #[serde(rename = "linked_page_count", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "linked_page_count",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub linked_page_count: Option<i64>,
-    #[serde(rename = "listed_item_count", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "listed_item_count",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub listed_item_count: Option<i64>,
-    #[serde(rename = "restrictions", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "restrictions",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub restrictions: Option<Vec<ModelPick6Pick6SportsRestriction>>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
-    #[serde(rename = "verified_on", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "verified_on",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub verified_on: Option<String>,
     #[serde(flatten)]
     pub additional: BTreeMap<String, Value>,
@@ -529,11 +809,19 @@ pub struct ModelPick6Pick6SportsResponse {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelPick6Pick6SportsRestriction {
-    #[serde(rename = "jurisdictions", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "jurisdictions",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub jurisdictions: Option<Vec<String>>,
     #[serde(rename = "note", default, skip_serializing_if = "Option::is_none")]
     pub note: Option<String>,
-    #[serde(rename = "sport_codes", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "sport_codes",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub sport_codes: Option<Vec<String>>,
     #[serde(flatten)]
     pub additional: BTreeMap<String, Value>,
@@ -577,7 +865,11 @@ pub struct ModelPick6Pick6SportsResponseDoc {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelPredictionsPredictionsAvailabilityRegion {
-    #[serde(rename = "description", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "description",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub description: Option<String>,
     #[serde(rename = "name", default, skip_serializing_if = "Option::is_none")]
     pub name: Option<String>,
@@ -585,9 +877,17 @@ pub struct ModelPredictionsPredictionsAvailabilityRegion {
     pub region_id: Option<String>,
     #[serde(rename = "status", default, skip_serializing_if = "Option::is_none")]
     pub status: Option<String>,
-    #[serde(rename = "status_description", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "status_description",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub status_description: Option<String>,
-    #[serde(rename = "status_label", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "status_label",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub status_label: Option<String>,
     #[serde(flatten)]
     pub additional: BTreeMap<String, Value>,
@@ -595,17 +895,29 @@ pub struct ModelPredictionsPredictionsAvailabilityRegion {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelPredictionsPredictionsAvailabilityResponse {
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
     #[serde(rename = "map_note", default, skip_serializing_if = "Option::is_none")]
     pub map_note: Option<String>,
     #[serde(rename = "map_title", default, skip_serializing_if = "Option::is_none")]
     pub map_title: Option<String>,
-    #[serde(rename = "region_count", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "region_count",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub region_count: Option<i64>,
     #[serde(rename = "regions", default, skip_serializing_if = "Option::is_none")]
     pub regions: Option<Vec<ModelPredictionsPredictionsAvailabilityRegion>>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
     #[serde(flatten)]
     pub additional: BTreeMap<String, Value>,
@@ -615,15 +927,31 @@ pub type ModelPredictionsPredictionsAvailabilityStatus = String;
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelPredictionsPredictionsCategoriesResponse {
-    #[serde(rename = "categories", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "categories",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub categories: Option<Vec<ModelPredictionsPredictionsCategory>>,
     #[serde(rename = "count", default, skip_serializing_if = "Option::is_none")]
     pub count: Option<i64>,
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
-    #[serde(rename = "league_count", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "league_count",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub league_count: Option<i64>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
     #[serde(flatten)]
     pub additional: BTreeMap<String, Value>,
@@ -667,19 +995,47 @@ pub struct ModelPredictionsPredictionsRuleSource {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelPredictionsPredictionsRulesResponse {
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
-    #[serde(rename = "rule_source_count", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "rule_source_count",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub rule_source_count: Option<i64>,
-    #[serde(rename = "rule_sources", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "rule_sources",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub rule_sources: Option<Vec<ModelPredictionsPredictionsRuleSource>>,
-    #[serde(rename = "settlement_category_count", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "settlement_category_count",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub settlement_category_count: Option<i64>,
-    #[serde(rename = "settlement_link_count", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "settlement_link_count",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub settlement_link_count: Option<i64>,
-    #[serde(rename = "settlement_sources", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "settlement_sources",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub settlement_sources: Option<Vec<ModelPredictionsPredictionsSettlementSource>>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
     #[serde(flatten)]
     pub additional: BTreeMap<String, Value>,
@@ -745,9 +1101,17 @@ pub struct ModelRacingRacingHorse {
     pub sex: Option<String>,
     #[serde(rename = "sire_name", default, skip_serializing_if = "Option::is_none")]
     pub sire_name: Option<String>,
-    #[serde(rename = "where_bred", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "where_bred",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub where_bred: Option<String>,
-    #[serde(rename = "year_of_birth", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "year_of_birth",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub year_of_birth: Option<i64>,
     #[serde(flatten)]
     pub additional: BTreeMap<String, Value>,
@@ -755,17 +1119,29 @@ pub struct ModelRacingRacingHorse {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelRacingRacingRace {
-    #[serde(rename = "post_time_utc", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "post_time_utc",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub post_time_utc: Option<String>,
     #[serde(rename = "race_id", default, skip_serializing_if = "Option::is_none")]
     pub race_id: Option<String>,
-    #[serde(rename = "race_number", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "race_number",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub race_number: Option<i64>,
     #[serde(rename = "status", default, skip_serializing_if = "Option::is_none")]
     pub status: Option<String>,
     #[serde(rename = "track_id", default, skip_serializing_if = "Option::is_none")]
     pub track_id: Option<String>,
-    #[serde(rename = "track_name", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "track_name",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub track_name: Option<String>,
     #[serde(flatten)]
     pub additional: BTreeMap<String, Value>,
@@ -777,37 +1153,77 @@ pub struct ModelRacingRacingRaceCard {
     pub distance: Option<String>,
     #[serde(rename = "entries", default, skip_serializing_if = "Option::is_none")]
     pub entries: Option<Vec<ModelRacingRacingRaceEntry>>,
-    #[serde(rename = "entry_count", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "entry_count",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub entry_count: Option<i64>,
-    #[serde(rename = "has_changes", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "has_changes",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub has_changes: Option<bool>,
-    #[serde(rename = "has_results", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "has_results",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub has_results: Option<bool>,
     #[serde(rename = "id", default, skip_serializing_if = "Option::is_none")]
     pub id: Option<String>,
-    #[serde(rename = "live_odds_available", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "live_odds_available",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub live_odds_available: Option<bool>,
-    #[serde(rename = "live_stream_status", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "live_stream_status",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub live_stream_status: Option<String>,
     #[serde(rename = "name", default, skip_serializing_if = "Option::is_none")]
     pub name: Option<String>,
     #[serde(rename = "number", default, skip_serializing_if = "Option::is_none")]
     pub number: Option<i64>,
-    #[serde(rename = "post_time_utc", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "post_time_utc",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub post_time_utc: Option<String>,
     #[serde(rename = "purse", default, skip_serializing_if = "Option::is_none")]
     pub purse: Option<i64>,
-    #[serde(rename = "replay_status", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "replay_status",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub replay_status: Option<String>,
-    #[serde(rename = "runner_count", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "runner_count",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub runner_count: Option<i64>,
     #[serde(rename = "status", default, skip_serializing_if = "Option::is_none")]
     pub status: Option<String>,
     #[serde(rename = "surface", default, skip_serializing_if = "Option::is_none")]
     pub surface: Option<String>,
-    #[serde(rename = "surface_condition", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "surface_condition",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub surface_condition: Option<String>,
-    #[serde(rename = "track_type", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "track_type",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub track_type: Option<String>,
     #[serde(rename = "type", default, skip_serializing_if = "Option::is_none")]
     pub type_: Option<String>,
@@ -817,21 +1233,45 @@ pub struct ModelRacingRacingRaceCard {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelRacingRacingRaceEntry {
-    #[serde(rename = "finish_position", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "finish_position",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub finish_position: Option<i64>,
     #[serde(rename = "horse", default, skip_serializing_if = "Option::is_none")]
     pub horse: Option<ModelRacingRacingHorse>,
     #[serde(rename = "live_odds", default, skip_serializing_if = "Option::is_none")]
     pub live_odds: Option<String>,
-    #[serde(rename = "live_odds_favorite", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "live_odds_favorite",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub live_odds_favorite: Option<bool>,
-    #[serde(rename = "morning_line_favorite", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "morning_line_favorite",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub morning_line_favorite: Option<bool>,
-    #[serde(rename = "morning_line_odds", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "morning_line_odds",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub morning_line_odds: Option<String>,
-    #[serde(rename = "post_position", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "post_position",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub post_position: Option<i64>,
-    #[serde(rename = "program_number", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "program_number",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub program_number: Option<String>,
     #[serde(rename = "scratched", default, skip_serializing_if = "Option::is_none")]
     pub scratched: Option<bool>,
@@ -843,13 +1283,25 @@ pub struct ModelRacingRacingRaceEntry {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelRacingRacingRaceInfoResponse {
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
-    #[serde(rename = "is_historic", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "is_historic",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub is_historic: Option<bool>,
     #[serde(rename = "race", default, skip_serializing_if = "Option::is_none")]
     pub race: Option<ModelRacingRacingRaceCard>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
     #[serde(rename = "track", default, skip_serializing_if = "Option::is_none")]
     pub track: Option<ModelRacingRacingRaceTrack>,
@@ -861,7 +1313,11 @@ pub struct ModelRacingRacingRaceInfoResponse {
 pub struct ModelRacingRacingRaceTrack {
     #[serde(rename = "code", default, skip_serializing_if = "Option::is_none")]
     pub code: Option<String>,
-    #[serde(rename = "country_code", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "country_code",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub country_code: Option<String>,
     #[serde(rename = "id", default, skip_serializing_if = "Option::is_none")]
     pub id: Option<String>,
@@ -877,11 +1333,19 @@ pub struct ModelRacingRacingRaceTrack {
 pub struct ModelRacingRacingScheduleResponse {
     #[serde(rename = "count", default, skip_serializing_if = "Option::is_none")]
     pub count: Option<i64>,
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
     #[serde(rename = "races", default, skip_serializing_if = "Option::is_none")]
     pub races: Option<Vec<ModelRacingRacingRace>>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
     #[serde(flatten)]
     pub additional: BTreeMap<String, Value>,
@@ -893,17 +1357,33 @@ pub struct ModelRacingRacingTrack {
     pub active: Option<bool>,
     #[serde(rename = "code", default, skip_serializing_if = "Option::is_none")]
     pub code: Option<String>,
-    #[serde(rename = "country_code", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "country_code",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub country_code: Option<String>,
     #[serde(rename = "id", default, skip_serializing_if = "Option::is_none")]
     pub id: Option<String>,
-    #[serde(rename = "live_stream_state", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "live_stream_state",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub live_stream_state: Option<String>,
     #[serde(rename = "name", default, skip_serializing_if = "Option::is_none")]
     pub name: Option<String>,
-    #[serde(rename = "race_count", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "race_count",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub race_count: Option<i64>,
-    #[serde(rename = "start_time", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "start_time",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub start_time: Option<String>,
     #[serde(rename = "status", default, skip_serializing_if = "Option::is_none")]
     pub status: Option<String>,
@@ -917,9 +1397,17 @@ pub struct ModelRacingRacingTrack {
 pub struct ModelRacingRacingTracksResponse {
     #[serde(rename = "count", default, skip_serializing_if = "Option::is_none")]
     pub count: Option<i64>,
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
     #[serde(rename = "tracks", default, skip_serializing_if = "Option::is_none")]
     pub tracks: Option<Vec<ModelRacingRacingTrack>>,
@@ -971,9 +1459,17 @@ pub struct ModelSportsbookEvent {
     pub markets: Option<Vec<ModelSportsbookMarket>>,
     #[serde(rename = "name", default, skip_serializing_if = "Option::is_none")]
     pub name: Option<String>,
-    #[serde(rename = "participants", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "participants",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub participants: Option<Vec<ModelSportsbookParticipant>>,
-    #[serde(rename = "start_time", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "start_time",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub start_time: Option<String>,
     #[serde(rename = "status", default, skip_serializing_if = "Option::is_none")]
     pub status: Option<String>,
@@ -985,19 +1481,39 @@ pub struct ModelSportsbookEvent {
 pub struct ModelSportsbookEventContextResponse {
     #[serde(rename = "event_id", default, skip_serializing_if = "Option::is_none")]
     pub event_id: Option<String>,
-    #[serde(rename = "event_seo_id", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "event_seo_id",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub event_seo_id: Option<String>,
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
     #[serde(rename = "league_id", default, skip_serializing_if = "Option::is_none")]
     pub league_id: Option<String>,
-    #[serde(rename = "league_seo_id", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "league_seo_id",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub league_seo_id: Option<String>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
     #[serde(rename = "sport_id", default, skip_serializing_if = "Option::is_none")]
     pub sport_id: Option<String>,
-    #[serde(rename = "sport_seo_id", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "sport_seo_id",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub sport_seo_id: Option<String>,
     #[serde(flatten)]
     pub additional: BTreeMap<String, Value>,
@@ -1009,13 +1525,25 @@ pub struct ModelSportsbookEventMarketsResponse {
     pub count: Option<i64>,
     #[serde(rename = "event_id", default, skip_serializing_if = "Option::is_none")]
     pub event_id: Option<String>,
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
     #[serde(rename = "markets", default, skip_serializing_if = "Option::is_none")]
     pub markets: Option<Vec<ModelSportsbookMarket>>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
-    #[serde(rename = "subcategory_id", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "subcategory_id",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub subcategory_id: Option<String>,
     #[serde(flatten)]
     pub additional: BTreeMap<String, Value>,
@@ -1023,7 +1551,11 @@ pub struct ModelSportsbookEventMarketsResponse {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelSportsbookEventResponse {
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
     #[serde(rename = "id", default, skip_serializing_if = "Option::is_none")]
     pub id: Option<String>,
@@ -1031,13 +1563,25 @@ pub struct ModelSportsbookEventResponse {
     pub league_id: Option<String>,
     #[serde(rename = "name", default, skip_serializing_if = "Option::is_none")]
     pub name: Option<String>,
-    #[serde(rename = "participants", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "participants",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub participants: Option<Vec<ModelSportsbookParticipant>>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
     #[serde(rename = "sport_id", default, skip_serializing_if = "Option::is_none")]
     pub sport_id: Option<String>,
-    #[serde(rename = "start_time", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "start_time",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub start_time: Option<String>,
     #[serde(rename = "status", default, skip_serializing_if = "Option::is_none")]
     pub status: Option<String>,
@@ -1047,9 +1591,17 @@ pub struct ModelSportsbookEventResponse {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelSportsbookFeaturedLeague {
-    #[serde(rename = "featured_order", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "featured_order",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub featured_order: Option<i64>,
-    #[serde(rename = "has_live_offers", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "has_live_offers",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub has_live_offers: Option<bool>,
     #[serde(rename = "id", default, skip_serializing_if = "Option::is_none")]
     pub id: Option<String>,
@@ -1071,11 +1623,19 @@ pub struct ModelSportsbookFeaturedLeague {
 pub struct ModelSportsbookFeaturedLeaguesResponse {
     #[serde(rename = "count", default, skip_serializing_if = "Option::is_none")]
     pub count: Option<i64>,
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
     #[serde(rename = "leagues", default, skip_serializing_if = "Option::is_none")]
     pub leagues: Option<Vec<ModelSportsbookFeaturedLeague>>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
     #[serde(flatten)]
     pub additional: BTreeMap<String, Value>,
@@ -1087,17 +1647,29 @@ pub struct ModelSportsbookFuturesResponse {
     pub count: Option<i64>,
     #[serde(rename = "events", default, skip_serializing_if = "Option::is_none")]
     pub events: Option<Vec<ModelSportsbookEvent>>,
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
     #[serde(rename = "league", default, skip_serializing_if = "Option::is_none")]
     pub league: Option<String>,
     #[serde(rename = "league_id", default, skip_serializing_if = "Option::is_none")]
     pub league_id: Option<String>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
     #[serde(rename = "sport", default, skip_serializing_if = "Option::is_none")]
     pub sport: Option<String>,
-    #[serde(rename = "subcategory_id", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "subcategory_id",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub subcategory_id: Option<String>,
     #[serde(flatten)]
     pub additional: BTreeMap<String, Value>,
@@ -1105,7 +1677,11 @@ pub struct ModelSportsbookFuturesResponse {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelSportsbookLeague {
-    #[serde(rename = "has_live_offers", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "has_live_offers",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub has_live_offers: Option<bool>,
     #[serde(rename = "id", default, skip_serializing_if = "Option::is_none")]
     pub id: Option<String>,
@@ -1123,11 +1699,23 @@ pub struct ModelSportsbookLeagueEvent {
     pub id: Option<String>,
     #[serde(rename = "name", default, skip_serializing_if = "Option::is_none")]
     pub name: Option<String>,
-    #[serde(rename = "participant_type", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "participant_type",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub participant_type: Option<String>,
-    #[serde(rename = "participants", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "participants",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub participants: Option<Vec<ModelSportsbookParticipant>>,
-    #[serde(rename = "start_time", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "start_time",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub start_time: Option<String>,
     #[serde(rename = "status", default, skip_serializing_if = "Option::is_none")]
     pub status: Option<String>,
@@ -1143,13 +1731,21 @@ pub struct ModelSportsbookLeagueEventsResponse {
     pub count: Option<i64>,
     #[serde(rename = "events", default, skip_serializing_if = "Option::is_none")]
     pub events: Option<Vec<ModelSportsbookLeagueEvent>>,
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
     #[serde(rename = "league", default, skip_serializing_if = "Option::is_none")]
     pub league: Option<String>,
     #[serde(rename = "league_id", default, skip_serializing_if = "Option::is_none")]
     pub league_id: Option<String>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
     #[serde(rename = "sport", default, skip_serializing_if = "Option::is_none")]
     pub sport: Option<String>,
@@ -1163,9 +1759,17 @@ pub struct ModelSportsbookLeagueEventsResponse {
 pub struct ModelSportsbookLeaguesResponse {
     #[serde(rename = "count", default, skip_serializing_if = "Option::is_none")]
     pub count: Option<i64>,
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
     #[serde(rename = "sports", default, skip_serializing_if = "Option::is_none")]
     pub sports: Option<Vec<ModelSportsbookSport>>,
@@ -1175,7 +1779,11 @@ pub struct ModelSportsbookLeaguesResponse {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelSportsbookLiveEvent {
-    #[serde(rename = "categories", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "categories",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub categories: Option<Vec<ModelSportsbookMarketCategory>>,
     #[serde(rename = "id", default, skip_serializing_if = "Option::is_none")]
     pub id: Option<String>,
@@ -1185,7 +1793,11 @@ pub struct ModelSportsbookLiveEvent {
     pub markets: Option<Vec<ModelSportsbookMarket>>,
     #[serde(rename = "name", default, skip_serializing_if = "Option::is_none")]
     pub name: Option<String>,
-    #[serde(rename = "participants", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "participants",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub participants: Option<Vec<ModelSportsbookParticipant>>,
     #[serde(rename = "period", default, skip_serializing_if = "Option::is_none")]
     pub period: Option<String>,
@@ -1193,11 +1805,19 @@ pub struct ModelSportsbookLiveEvent {
     pub score: Option<ModelSportsbookLiveScore>,
     #[serde(rename = "sport_id", default, skip_serializing_if = "Option::is_none")]
     pub sport_id: Option<String>,
-    #[serde(rename = "start_time", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "start_time",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub start_time: Option<String>,
     #[serde(rename = "status", default, skip_serializing_if = "Option::is_none")]
     pub status: Option<String>,
-    #[serde(rename = "subcategories", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "subcategories",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub subcategories: Option<Vec<ModelSportsbookMarketSubcategory>>,
     #[serde(flatten)]
     pub additional: BTreeMap<String, Value>,
@@ -1209,9 +1829,17 @@ pub struct ModelSportsbookLiveResponse {
     pub count: Option<i64>,
     #[serde(rename = "events", default, skip_serializing_if = "Option::is_none")]
     pub events: Option<Vec<ModelSportsbookLiveEvent>>,
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
     #[serde(flatten)]
     pub additional: BTreeMap<String, Value>,
@@ -1255,9 +1883,17 @@ pub struct ModelSportsbookLiveScorePeriod {
 pub struct ModelSportsbookMarket {
     #[serde(rename = "id", default, skip_serializing_if = "Option::is_none")]
     pub id: Option<String>,
-    #[serde(rename = "selections", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "selections",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub selections: Option<Vec<ModelSportsbookSelection>>,
-    #[serde(rename = "subcategory_id", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "subcategory_id",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub subcategory_id: Option<String>,
     #[serde(rename = "type", default, skip_serializing_if = "Option::is_none")]
     pub type_: Option<String>,
@@ -1277,7 +1913,11 @@ pub struct ModelSportsbookMarketCategory {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelSportsbookMarketSubcategory {
-    #[serde(rename = "category_id", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "category_id",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub category_id: Option<String>,
     #[serde(rename = "id", default, skip_serializing_if = "Option::is_none")]
     pub id: Option<String>,
@@ -1293,7 +1933,11 @@ pub struct ModelSportsbookOdds {
     pub american: Option<String>,
     #[serde(rename = "decimal", default, skip_serializing_if = "Option::is_none")]
     pub decimal: Option<String>,
-    #[serde(rename = "fractional", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fractional",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fractional: Option<String>,
     #[serde(flatten)]
     pub additional: BTreeMap<String, Value>,
@@ -1305,13 +1949,21 @@ pub struct ModelSportsbookOddsResponse {
     pub count: Option<i64>,
     #[serde(rename = "events", default, skip_serializing_if = "Option::is_none")]
     pub events: Option<Vec<ModelSportsbookEvent>>,
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
     #[serde(rename = "league", default, skip_serializing_if = "Option::is_none")]
     pub league: Option<String>,
     #[serde(rename = "league_id", default, skip_serializing_if = "Option::is_none")]
     pub league_id: Option<String>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
     #[serde(rename = "sport", default, skip_serializing_if = "Option::is_none")]
     pub sport: Option<String>,
@@ -1349,11 +2001,19 @@ pub struct ModelSportsbookQuickLink {
 pub struct ModelSportsbookQuickLinksResponse {
     #[serde(rename = "count", default, skip_serializing_if = "Option::is_none")]
     pub count: Option<i64>,
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
     #[serde(rename = "links", default, skip_serializing_if = "Option::is_none")]
     pub links: Option<Vec<ModelSportsbookQuickLink>>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
     #[serde(flatten)]
     pub additional: BTreeMap<String, Value>,
@@ -1365,7 +2025,11 @@ pub struct ModelSportsbookSelection {
     pub label: Option<String>,
     #[serde(rename = "odds", default, skip_serializing_if = "Option::is_none")]
     pub odds: Option<ModelSportsbookOdds>,
-    #[serde(rename = "outcome_type", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "outcome_type",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub outcome_type: Option<String>,
     #[serde(rename = "points", default, skip_serializing_if = "Option::is_none")]
     pub points: Option<f64>,
@@ -1403,11 +2067,19 @@ pub struct ModelSportsbookTeam {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelSportsbookTeamDetailResponse {
-    #[serde(rename = "abbreviation", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "abbreviation",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub abbreviation: Option<String>,
     #[serde(rename = "city", default, skip_serializing_if = "Option::is_none")]
     pub city: Option<String>,
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
     #[serde(rename = "id", default, skip_serializing_if = "Option::is_none")]
     pub id: Option<String>,
@@ -1415,13 +2087,29 @@ pub struct ModelSportsbookTeamDetailResponse {
     pub leagues: Option<Vec<ModelSportsbookTeamLeagueRef>>,
     #[serde(rename = "name", default, skip_serializing_if = "Option::is_none")]
     pub name: Option<String>,
-    #[serde(rename = "primary_color", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "primary_color",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub primary_color: Option<String>,
-    #[serde(rename = "secondary_color", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "secondary_color",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub secondary_color: Option<String>,
-    #[serde(rename = "short_name", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "short_name",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub short_name: Option<String>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
     #[serde(rename = "sport", default, skip_serializing_if = "Option::is_none")]
     pub sport: Option<String>,
@@ -1445,11 +2133,19 @@ pub struct ModelSportsbookTeamLeagueRef {
 pub struct ModelSportsbookTeamsResponse {
     #[serde(rename = "count", default, skip_serializing_if = "Option::is_none")]
     pub count: Option<i64>,
-    #[serde(rename = "fetched_at", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "fetched_at",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub fetched_at: Option<String>,
     #[serde(rename = "league", default, skip_serializing_if = "Option::is_none")]
     pub league: Option<String>,
-    #[serde(rename = "source_url", default, skip_serializing_if = "Option::is_none")]
+    #[serde(
+        rename = "source_url",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
     pub source_url: Option<String>,
     #[serde(rename = "sport", default, skip_serializing_if = "Option::is_none")]
     pub sport: Option<String>,

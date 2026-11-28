@@ -1,4 +1,6 @@
-use crawlora_draftkings::{Client, DraftkingsCasinoDirectoryParams, ModelCasinoCasinoDirectoryResponseDoc};
+use crawlora_draftkings::{
+    Client, DraftkingsCasinoDirectoryParams, ModelCasinoCasinoDirectoryResponseDoc,
+};
 
 #[tokio::main]
 async fn main() -> Result<(), Box<dyn std::error::Error>> {
