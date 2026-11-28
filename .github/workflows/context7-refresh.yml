@@ -1,0 +1,35 @@
+name: Refresh Context7 documentation
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: context7-refresh-${{ github.repository }}
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    if: ${{ vars.CONTEXT7_REFRESH_ENABLED == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Refresh Context7 library
+        env:
+          CONTEXT7_API_KEY: ${{ secrets.CONTEXT7_API_KEY }}
+          CONTEXT7_LIBRARY_NAME: /crawlora-org/crawlora-draftkings
+        run: |
+          if [ -z "${CONTEXT7_API_KEY:-}" ]; then
+            echo "::error::CONTEXT7_API_KEY Actions secret is missing."
+            exit 1
+          fi
+          curl --fail-with-body --silent --show-error \
+            --request POST https://context7.com/api/v1/refresh \
+            --header 'Content-Type: application/json' \
+            --header "Authorization: Bearer ${CONTEXT7_API_KEY}" \
+            --data "{\"libraryName\":\"${CONTEXT7_LIBRARY_NAME}\"}"
