@@ -1,0 +1,822 @@
+{
+  "platform": "draftkings",
+  "operationCount": 31,
+  "operationIds": [
+    "draftkings-casino-cleopatra-guide",
+    "draftkings-casino-directory",
+    "draftkings-casino-slots-categories",
+    "draftkings-casino-slots-guide",
+    "draftkings-casino-wheel-of-fortune-guide",
+    "draftkings-dfs-glossary",
+    "draftkings-dfs-guide",
+    "draftkings-dfs-nfl-best-ball-featured-contests",
+    "draftkings-dfs-rules-and-scoring",
+    "draftkings-dfs-sports",
+    "draftkings-event",
+    "draftkings-event-context",
+    "draftkings-event-markets",
+    "draftkings-featured-leagues",
+    "draftkings-futures",
+    "draftkings-league-events",
+    "draftkings-leagues",
+    "draftkings-live",
+    "draftkings-odds",
+    "draftkings-pick6-rule-page",
+    "draftkings-pick6-rules",
+    "draftkings-pick6-sports",
+    "draftkings-predictions-availability",
+    "draftkings-predictions-categories",
+    "draftkings-predictions-rules",
+    "draftkings-quick-links",
+    "draftkings-racing-race-info",
+    "draftkings-racing-schedule",
+    "draftkings-racing-tracks",
+    "draftkings-team",
+    "draftkings-teams"
+  ],
+  "methods": {
+    "casino_directory": "draftkings-casino-directory",
+    "casino_slots_guide": "draftkings-casino-slots-guide",
+    "casino_slots_categories": "draftkings-casino-slots-categories",
+    "casino_cleopatra_guide": "draftkings-casino-cleopatra-guide",
+    "casino_wheel_of_fortune_guide": "draftkings-casino-wheel-of-fortune-guide",
+    "dfs_glossary": "draftkings-dfs-glossary",
+    "dfs_guide": "draftkings-dfs-guide",
+    "dfs_nfl_best_ball_featured_contests": "draftkings-dfs-nfl-best-ball-featured-contests",
+    "dfs_rules_and_scoring": "draftkings-dfs-rules-and-scoring",
+    "dfs_sports": "draftkings-dfs-sports",
+    "pick6_rules": "draftkings-pick6-rules",
+    "pick6_rule_page": "draftkings-pick6-rule-page",
+    "pick6_sports": "draftkings-pick6-sports",
+    "predictions_availability": "draftkings-predictions-availability",
+    "predictions_categories": "draftkings-predictions-categories",
+    "predictions_rules": "draftkings-predictions-rules",
+    "racing_race_info": "draftkings-racing-race-info",
+    "racing_schedule": "draftkings-racing-schedule",
+    "racing_tracks": "draftkings-racing-tracks",
+    "event": "draftkings-event",
+    "event_context": "draftkings-event-context",
+    "event_markets": "draftkings-event-markets",
+    "featured_leagues": "draftkings-featured-leagues",
+    "futures": "draftkings-futures",
+    "league_events": "draftkings-league-events",
+    "leagues": "draftkings-leagues",
+    "live": "draftkings-live",
+    "odds": "draftkings-odds",
+    "quick_links": "draftkings-quick-links",
+    "team": "draftkings-team",
+    "teams": "draftkings-teams"
+  },
+  "operations": {
+    "draftkings-casino-directory": {
+      "id": "draftkings-casino-directory",
+      "method": "GET",
+      "path": "/draftkings/casino/directory",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-casino-slots-guide": {
+      "id": "draftkings-casino-slots-guide",
+      "method": "GET",
+      "path": "/draftkings/casino/slots-guide",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-casino-slots-categories": {
+      "id": "draftkings-casino-slots-categories",
+      "method": "GET",
+      "path": "/draftkings/casino/slots/categories",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-casino-cleopatra-guide": {
+      "id": "draftkings-casino-cleopatra-guide",
+      "method": "GET",
+      "path": "/draftkings/casino/slots/cleopatra-guide",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-casino-wheel-of-fortune-guide": {
+      "id": "draftkings-casino-wheel-of-fortune-guide",
+      "method": "GET",
+      "path": "/draftkings/casino/slots/wheel-of-fortune-guide",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-dfs-glossary": {
+      "id": "draftkings-dfs-glossary",
+      "method": "GET",
+      "path": "/draftkings/dfs/glossary",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-dfs-guide": {
+      "id": "draftkings-dfs-guide",
+      "method": "GET",
+      "path": "/draftkings/dfs/guide",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-dfs-nfl-best-ball-featured-contests": {
+      "id": "draftkings-dfs-nfl-best-ball-featured-contests",
+      "method": "GET",
+      "path": "/draftkings/dfs/nfl-best-ball/featured-contests",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-dfs-rules-and-scoring": {
+      "id": "draftkings-dfs-rules-and-scoring",
+      "method": "GET",
+      "path": "/draftkings/dfs/rules-and-scoring",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-dfs-sports": {
+      "id": "draftkings-dfs-sports",
+      "method": "GET",
+      "path": "/draftkings/dfs/sports",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-pick6-rules": {
+      "id": "draftkings-pick6-rules",
+      "method": "GET",
+      "path": "/draftkings/pick6/rules",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-pick6-rule-page": {
+      "id": "draftkings-pick6-rule-page",
+      "method": "GET",
+      "path": "/draftkings/pick6/rules/{slug}",
+      "pathParams": [
+        "slug"
+      ],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Sport/format slug listed by draftkings_pick6_rules",
+          "enum": [
+            "nfl",
+            "nba",
+            "nhl",
+            "pga-full-tournament",
+            "pga-single-round",
+            "mlb",
+            "wnba",
+            "nascar",
+            "cfb",
+            "cbb",
+            "soccer",
+            "valorant",
+            "miscellaneous",
+            "league-of-legends",
+            "counter-strike",
+            "call-of-duty",
+            "nfl-season-long",
+            "nba-season-long"
+          ],
+          "in": "path",
+          "name": "slug",
+          "required": true,
+          "type": "string",
+          "x-example": "pga-single-round"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-pick6-sports": {
+      "id": "draftkings-pick6-sports",
+      "method": "GET",
+      "path": "/draftkings/pick6/sports",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-predictions-availability": {
+      "id": "draftkings-predictions-availability",
+      "method": "GET",
+      "path": "/draftkings/predictions/availability",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-predictions-categories": {
+      "id": "draftkings-predictions-categories",
+      "method": "GET",
+      "path": "/draftkings/predictions/categories",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-predictions-rules": {
+      "id": "draftkings-predictions-rules",
+      "method": "GET",
+      "path": "/draftkings/predictions/rules",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-racing-race-info": {
+      "id": "draftkings-racing-race-info",
+      "method": "GET",
+      "path": "/draftkings/racing/race/{race_id}",
+      "pathParams": [
+        "race_id"
+      ],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Race ID from the public Racing schedule",
+          "in": "path",
+          "name": "race_id",
+          "required": true,
+          "type": "integer",
+          "x-example": 381519098
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-racing-schedule": {
+      "id": "draftkings-racing-schedule",
+      "method": "GET",
+      "path": "/draftkings/racing/schedule",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-racing-tracks": {
+      "id": "draftkings-racing-tracks",
+      "method": "GET",
+      "path": "/draftkings/racing/tracks",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-event": {
+      "id": "draftkings-event",
+      "method": "GET",
+      "path": "/draftkings/sportsbook/event",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "event_id",
+          "in": "query",
+          "type": "string",
+          "required": true
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Numeric DraftKings event id",
+          "in": "query",
+          "name": "event_id",
+          "required": true,
+          "type": "string",
+          "x-example": "34240140"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-event-context": {
+      "id": "draftkings-event-context",
+      "method": "GET",
+      "path": "/draftkings/sportsbook/event-context",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "event_id",
+          "in": "query",
+          "type": "string",
+          "required": true
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Numeric DraftKings event id",
+          "in": "query",
+          "name": "event_id",
+          "required": true,
+          "type": "string",
+          "x-example": "34522271"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-event-markets": {
+      "id": "draftkings-event-markets",
+      "method": "GET",
+      "path": "/draftkings/sportsbook/event-markets",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "event_id",
+          "in": "query",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "subcategory_id",
+          "in": "query",
+          "type": "string",
+          "required": true
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Numeric DraftKings event id",
+          "in": "query",
+          "name": "event_id",
+          "required": true,
+          "type": "string",
+          "x-example": "34497667"
+        },
+        {
+          "description": "Numeric DraftKings market subcategory id",
+          "in": "query",
+          "name": "subcategory_id",
+          "required": true,
+          "type": "string",
+          "x-example": "6354"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-featured-leagues": {
+      "id": "draftkings-featured-leagues",
+      "method": "GET",
+      "path": "/draftkings/sportsbook/featured-leagues",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-futures": {
+      "id": "draftkings-futures",
+      "method": "GET",
+      "path": "/draftkings/sportsbook/futures",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "league_id",
+          "in": "query",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "subcategory_id",
+          "in": "query",
+          "type": "string",
+          "required": true
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Numeric DraftKings league id",
+          "in": "query",
+          "name": "league_id",
+          "required": true,
+          "type": "string",
+          "x-example": "84240"
+        },
+        {
+          "description": "Numeric DraftKings futures market subcategory id",
+          "in": "query",
+          "name": "subcategory_id",
+          "required": true,
+          "type": "string",
+          "x-example": "17279"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-league-events": {
+      "id": "draftkings-league-events",
+      "method": "GET",
+      "path": "/draftkings/sportsbook/league-events",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "league_id",
+          "in": "query",
+          "type": "string",
+          "required": true
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Numeric DraftKings league id",
+          "in": "query",
+          "name": "league_id",
+          "required": true,
+          "type": "string",
+          "x-example": "84240"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-leagues": {
+      "id": "draftkings-leagues",
+      "method": "GET",
+      "path": "/draftkings/sportsbook/leagues",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-live": {
+      "id": "draftkings-live",
+      "method": "GET",
+      "path": "/draftkings/sportsbook/live",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-odds": {
+      "id": "draftkings-odds",
+      "method": "GET",
+      "path": "/draftkings/sportsbook/odds",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "league_id",
+          "in": "query",
+          "type": "string",
+          "required": true
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Numeric DraftKings league id",
+          "in": "query",
+          "name": "league_id",
+          "required": true,
+          "type": "string",
+          "x-example": "84240"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-quick-links": {
+      "id": "draftkings-quick-links",
+      "method": "GET",
+      "path": "/draftkings/sportsbook/quick-links",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-team": {
+      "id": "draftkings-team",
+      "method": "GET",
+      "path": "/draftkings/sportsbook/team",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "team_id",
+          "in": "query",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "sport",
+          "in": "query",
+          "type": "string",
+          "required": true,
+          "enum": [
+            "football",
+            "hockey",
+            "basketball",
+            "baseball"
+          ]
+        },
+        {
+          "name": "slug",
+          "in": "query",
+          "type": "string",
+          "required": true
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Numeric DraftKings team id",
+          "in": "query",
+          "name": "team_id",
+          "required": true,
+          "type": "string",
+          "x-example": "18454"
+        },
+        {
+          "description": "Sport: football, hockey, basketball, baseball",
+          "enum": [
+            "football",
+            "hockey",
+            "basketball",
+            "baseball"
+          ],
+          "in": "query",
+          "name": "sport",
+          "required": true,
+          "type": "string",
+          "x-example": "football"
+        },
+        {
+          "description": "Lowercase DraftKings team slug",
+          "in": "query",
+          "name": "slug",
+          "required": true,
+          "type": "string",
+          "x-example": "arizona-cardinals"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "draftkings-teams": {
+      "id": "draftkings-teams",
+      "method": "GET",
+      "path": "/draftkings/sportsbook/teams",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "league",
+          "in": "query",
+          "type": "string",
+          "required": true,
+          "enum": [
+            "nfl",
+            "nhl",
+            "nba",
+            "cbb",
+            "mlb",
+            "cfb"
+          ]
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "League: nfl, nhl, nba, cbb, mlb, cfb",
+          "enum": [
+            "nfl",
+            "nhl",
+            "nba",
+            "cbb",
+            "mlb",
+            "cfb"
+          ],
+          "in": "query",
+          "name": "league",
+          "required": true,
+          "type": "string",
+          "x-example": "nfl"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    }
+  }
+}

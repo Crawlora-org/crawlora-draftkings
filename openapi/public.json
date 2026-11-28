@@ -1,0 +1,3888 @@
+{
+  "basePath": "/api/v1",
+  "definitions": {
+    "app.Response": {
+      "description": "The Response struct is used for wrapping the API response with a code, message, and data.",
+      "properties": {
+        "code": {
+          "description": "Code is the HTTP status code or a custom code used to indicate the result of the request\n@example 200",
+          "type": "integer"
+        },
+        "data": {
+          "description": "Data is the response data (can be any object or null)\n@example {\"id\": 1, \"name\": \"John Doe\"}"
+        },
+        "msg": {
+          "description": "Msg is the message that describes the result of the request\n@example \"Request successful\""
+        }
+      },
+      "type": "object"
+    },
+    "casino.CasinoCleopatraGuideResponse": {
+      "properties": {
+        "fetched_at": {
+          "type": "string"
+        },
+        "section_count": {
+          "type": "integer"
+        },
+        "sections": {
+          "items": {
+            "$ref": "#/definitions/casino.CasinoSlotsGuideSection"
+          },
+          "type": "array"
+        },
+        "source_url": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "casino.CasinoDirectoryResponse": {
+      "properties": {
+        "count": {
+          "type": "integer"
+        },
+        "fetched_at": {
+          "type": "string"
+        },
+        "links": {
+          "items": {
+            "$ref": "#/definitions/casino.CasinoLink"
+          },
+          "type": "array"
+        },
+        "source_url": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "casino.CasinoLink": {
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "casino.CasinoSlotsCategoriesResponse": {
+      "properties": {
+        "categories": {
+          "items": {
+            "$ref": "#/definitions/casino.CasinoSlotsCategory"
+          },
+          "type": "array"
+        },
+        "category_count": {
+          "type": "integer"
+        },
+        "fetched_at": {
+          "type": "string"
+        },
+        "source_url": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "casino.CasinoSlotsCategory": {
+      "properties": {
+        "category_id": {
+          "example": "105",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "dynamic_games",
+            "top_games"
+          ],
+          "example": "top_games",
+          "type": "string"
+        },
+        "name": {
+          "example": "Top Slots",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "casino.CasinoSlotsGuideResponse": {
+      "properties": {
+        "fetched_at": {
+          "type": "string"
+        },
+        "section_count": {
+          "type": "integer"
+        },
+        "sections": {
+          "items": {
+            "$ref": "#/definitions/casino.CasinoSlotsGuideSection"
+          },
+          "type": "array"
+        },
+        "source_url": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "casino.CasinoSlotsGuideSection": {
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "casino.CasinoWheelOfFortuneGuideResponse": {
+      "properties": {
+        "fetched_at": {
+          "type": "string"
+        },
+        "section_count": {
+          "type": "integer"
+        },
+        "sections": {
+          "items": {
+            "$ref": "#/definitions/casino.CasinoSlotsGuideSection"
+          },
+          "type": "array"
+        },
+        "source_url": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "casino.casinoCleopatraGuideResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/casino.CasinoCleopatraGuideResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "casino.casinoDirectoryResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/casino.CasinoDirectoryResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "casino.casinoSlotsCategoriesResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/casino.CasinoSlotsCategoriesResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "casino.casinoSlotsGuideResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/casino.CasinoSlotsGuideResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "casino.casinoWheelOfFortuneGuideResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/casino.CasinoWheelOfFortuneGuideResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "dfs.DFSContestType": {
+      "properties": {
+        "description": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "dfs.DFSGlossaryResponse": {
+      "properties": {
+        "fetched_at": {
+          "type": "string"
+        },
+        "source_url": {
+          "type": "string"
+        },
+        "term_count": {
+          "type": "integer"
+        },
+        "terms": {
+          "items": {
+            "$ref": "#/definitions/dfs.DFSGlossaryTerm"
+          },
+          "type": "array"
+        }
+      },
+      "type": "object"
+    },
+    "dfs.DFSGlossaryTerm": {
+      "properties": {
+        "definition": {
+          "type": "string"
+        },
+        "term": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "dfs.DFSGuideResponse": {
+      "properties": {
+        "contest_type_count": {
+          "type": "integer"
+        },
+        "contest_types": {
+          "items": {
+            "$ref": "#/definitions/dfs.DFSContestType"
+          },
+          "type": "array"
+        },
+        "fetched_at": {
+          "type": "string"
+        },
+        "source_url": {
+          "type": "string"
+        },
+        "sport_page_count": {
+          "type": "integer"
+        },
+        "sport_pages": {
+          "items": {
+            "$ref": "#/definitions/dfs.DFSSportPage"
+          },
+          "type": "array"
+        }
+      },
+      "type": "object"
+    },
+    "dfs.DFSNFLBestBallContest": {
+      "properties": {
+        "entry_fee_label": {
+          "type": "string"
+        },
+        "maximum_entries": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        },
+        "top_prize_label": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "dfs.DFSNFLBestBallContestsResponse": {
+      "properties": {
+        "contest_count": {
+          "type": "integer"
+        },
+        "contests": {
+          "items": {
+            "$ref": "#/definitions/dfs.DFSNFLBestBallContest"
+          },
+          "type": "array"
+        },
+        "fetched_at": {
+          "type": "string"
+        },
+        "season": {
+          "type": "integer"
+        },
+        "source_url": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "dfs.DFSRulesAndScoringResponse": {
+      "properties": {
+        "fetched_at": {
+          "type": "string"
+        },
+        "game_type_count": {
+          "type": "integer"
+        },
+        "overview": {
+          "$ref": "#/definitions/dfs.DFSScoringRule"
+        },
+        "rule_count": {
+          "type": "integer"
+        },
+        "source_url": {
+          "type": "string"
+        },
+        "sport_count": {
+          "type": "integer"
+        },
+        "sports": {
+          "items": {
+            "$ref": "#/definitions/dfs.DFSRulesSport"
+          },
+          "type": "array"
+        }
+      },
+      "type": "object"
+    },
+    "dfs.DFSRulesSport": {
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        },
+        "rule_count": {
+          "type": "integer"
+        },
+        "rules": {
+          "items": {
+            "$ref": "#/definitions/dfs.DFSScoringRule"
+          },
+          "type": "array"
+        },
+        "slug": {
+          "type": "string"
+        },
+        "sort_order": {
+          "type": "integer"
+        }
+      },
+      "type": "object"
+    },
+    "dfs.DFSScoringRule": {
+      "properties": {
+        "content_html": {
+          "type": "string"
+        },
+        "content_text": {
+          "type": "string"
+        },
+        "game_types": {
+          "items": {
+            "type": "integer"
+          },
+          "type": "array"
+        },
+        "name": {
+          "type": "string"
+        },
+        "slug": {
+          "type": "string"
+        },
+        "sort_order": {
+          "type": "integer"
+        }
+      },
+      "type": "object"
+    },
+    "dfs.DFSSport": {
+      "properties": {
+        "full_name": {
+          "type": "string"
+        },
+        "has_public_contests": {
+          "type": "boolean"
+        },
+        "id": {
+          "type": "integer"
+        },
+        "is_enabled": {
+          "type": "boolean"
+        },
+        "region_full_name": {
+          "type": "string"
+        },
+        "sort_order": {
+          "type": "integer"
+        },
+        "sport_code": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "dfs.DFSSportPage": {
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "dfs.DFSSportsResponse": {
+      "properties": {
+        "count": {
+          "type": "integer"
+        },
+        "fetched_at": {
+          "type": "string"
+        },
+        "region_code": {
+          "type": "string"
+        },
+        "source_url": {
+          "type": "string"
+        },
+        "sports": {
+          "items": {
+            "$ref": "#/definitions/dfs.DFSSport"
+          },
+          "type": "array"
+        }
+      },
+      "type": "object"
+    },
+    "dfs.dfsGlossaryResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/dfs.DFSGlossaryResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "dfs.dfsGuideResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/dfs.DFSGuideResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "dfs.dfsNFLBestBallFeaturedContestsResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/dfs.DFSNFLBestBallContestsResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "dfs.dfsRulesAndScoringResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/dfs.DFSRulesAndScoringResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "dfs.dfsSportsResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/dfs.DFSSportsResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "pick6.Pick6RuleDetailResponse": {
+      "properties": {
+        "fetched_at": {
+          "type": "string"
+        },
+        "section_count": {
+          "type": "integer"
+        },
+        "sections": {
+          "items": {
+            "$ref": "#/definitions/pick6.Pick6RuleSection"
+          },
+          "type": "array"
+        },
+        "slug": {
+          "type": "string"
+        },
+        "source_url": {
+          "type": "string"
+        },
+        "sport": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "pick6.Pick6RulePage": {
+      "properties": {
+        "detail_endpoint_supported": {
+          "type": "boolean"
+        },
+        "slug": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "pick6.Pick6RuleSection": {
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "pick6.Pick6RulesResponse": {
+      "properties": {
+        "fetched_at": {
+          "type": "string"
+        },
+        "rule_page_count": {
+          "type": "integer"
+        },
+        "rule_pages": {
+          "items": {
+            "$ref": "#/definitions/pick6.Pick6RulePage"
+          },
+          "type": "array"
+        },
+        "section_count": {
+          "type": "integer"
+        },
+        "sections": {
+          "items": {
+            "$ref": "#/definitions/pick6.Pick6RuleSection"
+          },
+          "type": "array"
+        },
+        "source_url": {
+          "type": "string"
+        },
+        "sport": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "pick6.Pick6Sport": {
+      "properties": {
+        "has_help_center_link": {
+          "type": "boolean"
+        },
+        "name": {
+          "type": "string"
+        },
+        "sport_code": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "pick6.Pick6SportCategory": {
+      "properties": {
+        "items": {
+          "items": {
+            "$ref": "#/definitions/pick6.Pick6Sport"
+          },
+          "type": "array"
+        },
+        "name": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "pick6.Pick6SportsResponse": {
+      "properties": {
+        "categories": {
+          "items": {
+            "$ref": "#/definitions/pick6.Pick6SportCategory"
+          },
+          "type": "array"
+        },
+        "category_count": {
+          "type": "integer"
+        },
+        "linked_page_count": {
+          "type": "integer"
+        },
+        "listed_item_count": {
+          "type": "integer"
+        },
+        "restrictions": {
+          "items": {
+            "$ref": "#/definitions/pick6.Pick6SportsRestriction"
+          },
+          "type": "array"
+        },
+        "source_url": {
+          "type": "string"
+        },
+        "verified_on": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "pick6.Pick6SportsRestriction": {
+      "properties": {
+        "jurisdictions": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "note": {
+          "type": "string"
+        },
+        "sport_codes": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        }
+      },
+      "type": "object"
+    },
+    "pick6.pick6RuleDetailResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/pick6.Pick6RuleDetailResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "pick6.pick6RulesResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/pick6.Pick6RulesResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "pick6.pick6SportsResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/pick6.Pick6SportsResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "predictions.PredictionsAvailabilityRegion": {
+      "properties": {
+        "description": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "region_id": {
+          "type": "string"
+        },
+        "status": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/predictions.PredictionsAvailabilityStatus"
+            }
+          ],
+          "enum": [
+            "all_markets_available",
+            "financial_markets_only",
+            "sports_markets_unavailable",
+            "no_markets_available"
+          ]
+        },
+        "status_description": {
+          "type": "string"
+        },
+        "status_label": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "predictions.PredictionsAvailabilityResponse": {
+      "properties": {
+        "fetched_at": {
+          "type": "string"
+        },
+        "map_note": {
+          "type": "string"
+        },
+        "map_title": {
+          "type": "string"
+        },
+        "region_count": {
+          "type": "integer"
+        },
+        "regions": {
+          "items": {
+            "$ref": "#/definitions/predictions.PredictionsAvailabilityRegion"
+          },
+          "type": "array"
+        },
+        "source_url": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "predictions.PredictionsAvailabilityStatus": {
+      "enum": [
+        "all_markets_available",
+        "financial_markets_only",
+        "sports_markets_unavailable",
+        "no_markets_available"
+      ],
+      "type": "string",
+      "x-enum-varnames": [
+        "PredictionsAvailabilityAllMarketsAvailable",
+        "PredictionsAvailabilityFinancialMarketsOnly",
+        "PredictionsAvailabilitySportsMarketsUnavailable",
+        "PredictionsAvailabilityNoMarketsAvailable"
+      ]
+    },
+    "predictions.PredictionsCategoriesResponse": {
+      "properties": {
+        "categories": {
+          "items": {
+            "$ref": "#/definitions/predictions.PredictionsCategory"
+          },
+          "type": "array"
+        },
+        "count": {
+          "type": "integer"
+        },
+        "fetched_at": {
+          "type": "string"
+        },
+        "league_count": {
+          "type": "integer"
+        },
+        "source_url": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "predictions.PredictionsCategory": {
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "leagues": {
+          "items": {
+            "$ref": "#/definitions/predictions.PredictionsLeague"
+          },
+          "type": "array"
+        },
+        "name": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "predictions.PredictionsLeague": {
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "predictions.PredictionsRuleSource": {
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "predictions.PredictionsRulesResponse": {
+      "properties": {
+        "fetched_at": {
+          "type": "string"
+        },
+        "rule_source_count": {
+          "type": "integer"
+        },
+        "rule_sources": {
+          "items": {
+            "$ref": "#/definitions/predictions.PredictionsRuleSource"
+          },
+          "type": "array"
+        },
+        "settlement_category_count": {
+          "type": "integer"
+        },
+        "settlement_link_count": {
+          "type": "integer"
+        },
+        "settlement_sources": {
+          "items": {
+            "$ref": "#/definitions/predictions.PredictionsSettlementSource"
+          },
+          "type": "array"
+        },
+        "source_url": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "predictions.PredictionsSettlementSource": {
+      "properties": {
+        "category": {
+          "type": "string"
+        },
+        "links": {
+          "items": {
+            "$ref": "#/definitions/predictions.PredictionsRuleSource"
+          },
+          "type": "array"
+        }
+      },
+      "type": "object"
+    },
+    "predictions.predictionsAvailabilityResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/predictions.PredictionsAvailabilityResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "predictions.predictionsCategoriesResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/predictions.PredictionsCategoriesResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "predictions.predictionsRulesResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/predictions.PredictionsRulesResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "racing.RacingHorse": {
+      "properties": {
+        "age": {
+          "type": "string"
+        },
+        "color": {
+          "type": "string"
+        },
+        "dam_name": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "sex": {
+          "type": "string"
+        },
+        "sire_name": {
+          "type": "string"
+        },
+        "where_bred": {
+          "type": "string"
+        },
+        "year_of_birth": {
+          "type": "integer"
+        }
+      },
+      "type": "object"
+    },
+    "racing.RacingRace": {
+      "properties": {
+        "post_time_utc": {
+          "type": "string"
+        },
+        "race_id": {
+          "type": "string"
+        },
+        "race_number": {
+          "type": "integer"
+        },
+        "status": {
+          "type": "string"
+        },
+        "track_id": {
+          "type": "string"
+        },
+        "track_name": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "racing.RacingRaceCard": {
+      "properties": {
+        "distance": {
+          "type": "string"
+        },
+        "entries": {
+          "items": {
+            "$ref": "#/definitions/racing.RacingRaceEntry"
+          },
+          "type": "array"
+        },
+        "entry_count": {
+          "type": "integer"
+        },
+        "has_changes": {
+          "type": "boolean"
+        },
+        "has_results": {
+          "type": "boolean"
+        },
+        "id": {
+          "type": "string"
+        },
+        "live_odds_available": {
+          "type": "boolean"
+        },
+        "live_stream_status": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "number": {
+          "type": "integer"
+        },
+        "post_time_utc": {
+          "type": "string"
+        },
+        "purse": {
+          "type": "integer"
+        },
+        "replay_status": {
+          "type": "string"
+        },
+        "runner_count": {
+          "type": "integer"
+        },
+        "status": {
+          "type": "string"
+        },
+        "surface": {
+          "type": "string"
+        },
+        "surface_condition": {
+          "type": "string"
+        },
+        "track_type": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "racing.RacingRaceEntry": {
+      "properties": {
+        "finish_position": {
+          "type": "integer"
+        },
+        "horse": {
+          "$ref": "#/definitions/racing.RacingHorse"
+        },
+        "live_odds": {
+          "type": "string"
+        },
+        "live_odds_favorite": {
+          "type": "boolean"
+        },
+        "morning_line_favorite": {
+          "type": "boolean"
+        },
+        "morning_line_odds": {
+          "type": "string"
+        },
+        "post_position": {
+          "type": "integer"
+        },
+        "program_number": {
+          "type": "string"
+        },
+        "scratched": {
+          "type": "boolean"
+        },
+        "weight": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "racing.RacingRaceInfoResponse": {
+      "properties": {
+        "fetched_at": {
+          "type": "string"
+        },
+        "is_historic": {
+          "type": "boolean"
+        },
+        "race": {
+          "$ref": "#/definitions/racing.RacingRaceCard"
+        },
+        "source_url": {
+          "type": "string"
+        },
+        "track": {
+          "$ref": "#/definitions/racing.RacingRaceTrack"
+        }
+      },
+      "type": "object"
+    },
+    "racing.RacingRaceTrack": {
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "country_code": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "racing.RacingScheduleResponse": {
+      "properties": {
+        "count": {
+          "type": "integer"
+        },
+        "fetched_at": {
+          "type": "string"
+        },
+        "races": {
+          "items": {
+            "$ref": "#/definitions/racing.RacingRace"
+          },
+          "type": "array"
+        },
+        "source_url": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "racing.RacingTrack": {
+      "properties": {
+        "active": {
+          "type": "boolean"
+        },
+        "code": {
+          "type": "string"
+        },
+        "country_code": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "live_stream_state": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "race_count": {
+          "type": "integer"
+        },
+        "start_time": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "racing.RacingTracksResponse": {
+      "properties": {
+        "count": {
+          "type": "integer"
+        },
+        "fetched_at": {
+          "type": "string"
+        },
+        "source_url": {
+          "type": "string"
+        },
+        "tracks": {
+          "items": {
+            "$ref": "#/definitions/racing.RacingTrack"
+          },
+          "type": "array"
+        }
+      },
+      "type": "object"
+    },
+    "racing.racingRaceInfoResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/racing.RacingRaceInfoResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "racing.racingScheduleResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/racing.RacingScheduleResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "racing.racingTracksResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/racing.RacingTracksResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.Event": {
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "markets": {
+          "items": {
+            "$ref": "#/definitions/sportsbook.Market"
+          },
+          "type": "array"
+        },
+        "name": {
+          "example": "CAR Panthers @ BUF Bills",
+          "type": "string"
+        },
+        "participants": {
+          "items": {
+            "$ref": "#/definitions/sportsbook.Participant"
+          },
+          "type": "array"
+        },
+        "start_time": {
+          "type": "string"
+        },
+        "status": {
+          "example": "NOT_STARTED",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.EventContextResponse": {
+      "properties": {
+        "event_id": {
+          "example": "34522271",
+          "type": "string"
+        },
+        "event_seo_id": {
+          "example": "chi-white-sox-@-det-tigers",
+          "type": "string"
+        },
+        "fetched_at": {
+          "type": "string"
+        },
+        "league_id": {
+          "example": "84240",
+          "type": "string"
+        },
+        "league_seo_id": {
+          "example": "mlb",
+          "type": "string"
+        },
+        "source_url": {
+          "type": "string"
+        },
+        "sport_id": {
+          "example": "7",
+          "type": "string"
+        },
+        "sport_seo_id": {
+          "example": "baseball",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.EventMarketsResponse": {
+      "properties": {
+        "count": {
+          "type": "integer"
+        },
+        "event_id": {
+          "type": "string"
+        },
+        "fetched_at": {
+          "type": "string"
+        },
+        "markets": {
+          "items": {
+            "$ref": "#/definitions/sportsbook.Market"
+          },
+          "type": "array"
+        },
+        "source_url": {
+          "type": "string"
+        },
+        "subcategory_id": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.EventResponse": {
+      "properties": {
+        "fetched_at": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "league_id": {
+          "example": "84240",
+          "type": "string"
+        },
+        "name": {
+          "example": "CAR Panthers @ BUF Bills",
+          "type": "string"
+        },
+        "participants": {
+          "items": {
+            "$ref": "#/definitions/sportsbook.Participant"
+          },
+          "type": "array"
+        },
+        "source_url": {
+          "type": "string"
+        },
+        "sport_id": {
+          "example": "7",
+          "type": "string"
+        },
+        "start_time": {
+          "type": "string"
+        },
+        "status": {
+          "example": "NOT_STARTED",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.FeaturedLeague": {
+      "properties": {
+        "featured_order": {
+          "example": 4855,
+          "type": "integer"
+        },
+        "has_live_offers": {
+          "type": "boolean"
+        },
+        "id": {
+          "example": "84240",
+          "type": "string"
+        },
+        "name": {
+          "example": "MLB",
+          "type": "string"
+        },
+        "slug": {
+          "example": "mlb",
+          "type": "string"
+        },
+        "sport": {
+          "example": "Baseball",
+          "type": "string"
+        },
+        "sport_id": {
+          "example": "7",
+          "type": "string"
+        },
+        "tags": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.FeaturedLeaguesResponse": {
+      "properties": {
+        "count": {
+          "type": "integer"
+        },
+        "fetched_at": {
+          "type": "string"
+        },
+        "leagues": {
+          "items": {
+            "$ref": "#/definitions/sportsbook.FeaturedLeague"
+          },
+          "type": "array"
+        },
+        "source_url": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.FuturesResponse": {
+      "properties": {
+        "count": {
+          "type": "integer"
+        },
+        "events": {
+          "items": {
+            "$ref": "#/definitions/sportsbook.Event"
+          },
+          "type": "array"
+        },
+        "fetched_at": {
+          "type": "string"
+        },
+        "league": {
+          "example": "MLB",
+          "type": "string"
+        },
+        "league_id": {
+          "type": "string"
+        },
+        "source_url": {
+          "type": "string"
+        },
+        "sport": {
+          "example": "Baseball",
+          "type": "string"
+        },
+        "subcategory_id": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.League": {
+      "properties": {
+        "has_live_offers": {
+          "type": "boolean"
+        },
+        "id": {
+          "example": "104557",
+          "type": "string"
+        },
+        "name": {
+          "example": "ITF Doubles - Muttenz (M)",
+          "type": "string"
+        },
+        "slug": {
+          "example": "itf-m25-muttenz%2C-doubles",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.LeagueEvent": {
+      "properties": {
+        "id": {
+          "example": "34522271",
+          "type": "string"
+        },
+        "name": {
+          "example": "CHI White Sox @ DET Tigers",
+          "type": "string"
+        },
+        "participant_type": {
+          "example": "TwoTeam",
+          "type": "string"
+        },
+        "participants": {
+          "items": {
+            "$ref": "#/definitions/sportsbook.Participant"
+          },
+          "type": "array"
+        },
+        "start_time": {
+          "type": "string"
+        },
+        "status": {
+          "example": "NOT_STARTED",
+          "type": "string"
+        },
+        "tags": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.LeagueEventsResponse": {
+      "properties": {
+        "count": {
+          "type": "integer"
+        },
+        "events": {
+          "items": {
+            "$ref": "#/definitions/sportsbook.LeagueEvent"
+          },
+          "type": "array"
+        },
+        "fetched_at": {
+          "type": "string"
+        },
+        "league": {
+          "example": "MLB",
+          "type": "string"
+        },
+        "league_id": {
+          "example": "84240",
+          "type": "string"
+        },
+        "source_url": {
+          "type": "string"
+        },
+        "sport": {
+          "example": "Baseball",
+          "type": "string"
+        },
+        "sport_id": {
+          "example": "7",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.LeaguesResponse": {
+      "properties": {
+        "count": {
+          "type": "integer"
+        },
+        "fetched_at": {
+          "type": "string"
+        },
+        "source_url": {
+          "type": "string"
+        },
+        "sports": {
+          "items": {
+            "$ref": "#/definitions/sportsbook.Sport"
+          },
+          "type": "array"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.LiveEvent": {
+      "properties": {
+        "categories": {
+          "items": {
+            "$ref": "#/definitions/sportsbook.MarketCategory"
+          },
+          "type": "array"
+        },
+        "id": {
+          "example": "34525244",
+          "type": "string"
+        },
+        "league_id": {
+          "example": "104557",
+          "type": "string"
+        },
+        "markets": {
+          "items": {
+            "$ref": "#/definitions/sportsbook.Market"
+          },
+          "type": "array"
+        },
+        "name": {
+          "example": "A. Casanova / Parizzia vs N. Hipfl / C. Mueller",
+          "type": "string"
+        },
+        "participants": {
+          "items": {
+            "$ref": "#/definitions/sportsbook.Participant"
+          },
+          "type": "array"
+        },
+        "period": {
+          "example": "2nd",
+          "type": "string"
+        },
+        "score": {
+          "$ref": "#/definitions/sportsbook.LiveScore"
+        },
+        "sport_id": {
+          "example": "6",
+          "type": "string"
+        },
+        "start_time": {
+          "type": "string"
+        },
+        "status": {
+          "example": "STARTED",
+          "type": "string"
+        },
+        "subcategories": {
+          "items": {
+            "$ref": "#/definitions/sportsbook.MarketSubcategory"
+          },
+          "type": "array"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.LiveResponse": {
+      "properties": {
+        "count": {
+          "type": "integer"
+        },
+        "events": {
+          "items": {
+            "$ref": "#/definitions/sportsbook.LiveEvent"
+          },
+          "type": "array"
+        },
+        "fetched_at": {
+          "type": "string"
+        },
+        "source_url": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.LiveScore": {
+      "properties": {
+        "current": {
+          "$ref": "#/definitions/sportsbook.LiveScoreLine"
+        },
+        "on_serve": {
+          "example": "away",
+          "type": "string"
+        },
+        "periods": {
+          "items": {
+            "$ref": "#/definitions/sportsbook.LiveScorePeriod"
+          },
+          "type": "array"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.LiveScoreLine": {
+      "properties": {
+        "away": {
+          "example": "30",
+          "type": "string"
+        },
+        "home": {
+          "example": "30",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.LiveScorePeriod": {
+      "properties": {
+        "away": {
+          "example": "30",
+          "type": "string"
+        },
+        "home": {
+          "example": "30",
+          "type": "string"
+        },
+        "name": {
+          "example": "1",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.Market": {
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "selections": {
+          "items": {
+            "$ref": "#/definitions/sportsbook.Selection"
+          },
+          "type": "array"
+        },
+        "subcategory_id": {
+          "example": "4519",
+          "type": "string"
+        },
+        "type": {
+          "example": "Moneyline",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.MarketCategory": {
+      "properties": {
+        "id": {
+          "example": "488",
+          "type": "string"
+        },
+        "name": {
+          "example": "Match Lines",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.MarketSubcategory": {
+      "properties": {
+        "category_id": {
+          "example": "488",
+          "type": "string"
+        },
+        "id": {
+          "example": "6364",
+          "type": "string"
+        },
+        "name": {
+          "example": "Moneyline",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.Odds": {
+      "properties": {
+        "american": {
+          "example": "+130",
+          "type": "string"
+        },
+        "decimal": {
+          "example": "2.30",
+          "type": "string"
+        },
+        "fractional": {
+          "example": "13/10",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.OddsResponse": {
+      "properties": {
+        "count": {
+          "type": "integer"
+        },
+        "events": {
+          "items": {
+            "$ref": "#/definitions/sportsbook.Event"
+          },
+          "type": "array"
+        },
+        "fetched_at": {
+          "type": "string"
+        },
+        "league": {
+          "example": "NFL",
+          "type": "string"
+        },
+        "league_id": {
+          "type": "string"
+        },
+        "source_url": {
+          "type": "string"
+        },
+        "sport": {
+          "example": "Football",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.Participant": {
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "example": "BUF Bills",
+          "type": "string"
+        },
+        "role": {
+          "example": "Home",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.QuickLink": {
+      "properties": {
+        "league_id": {
+          "example": "84240",
+          "type": "string"
+        },
+        "name": {
+          "example": "MLB",
+          "type": "string"
+        },
+        "path": {
+          "example": "/leagues/baseball/mlb",
+          "type": "string"
+        },
+        "sport_id": {
+          "example": "7",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.QuickLinksResponse": {
+      "properties": {
+        "count": {
+          "type": "integer"
+        },
+        "fetched_at": {
+          "type": "string"
+        },
+        "links": {
+          "items": {
+            "$ref": "#/definitions/sportsbook.QuickLink"
+          },
+          "type": "array"
+        },
+        "source_url": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.Selection": {
+      "properties": {
+        "label": {
+          "example": "CAR Panthers",
+          "type": "string"
+        },
+        "odds": {
+          "$ref": "#/definitions/sportsbook.Odds"
+        },
+        "outcome_type": {
+          "example": "Away",
+          "type": "string"
+        },
+        "points": {
+          "example": 3,
+          "type": "number"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.Sport": {
+      "properties": {
+        "id": {
+          "example": "6",
+          "type": "string"
+        },
+        "leagues": {
+          "items": {
+            "$ref": "#/definitions/sportsbook.League"
+          },
+          "type": "array"
+        },
+        "name": {
+          "example": "Tennis",
+          "type": "string"
+        },
+        "slug": {
+          "example": "tennis",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.Team": {
+      "properties": {
+        "id": {
+          "example": "18454",
+          "type": "string"
+        },
+        "name": {
+          "example": "Arizona Cardinals",
+          "type": "string"
+        },
+        "slug": {
+          "example": "arizona-cardinals",
+          "type": "string"
+        },
+        "url": {
+          "example": "https://sportsbook.draftkings.com/teams/football/arizona-cardinals-odds-18454",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.TeamDetailResponse": {
+      "properties": {
+        "abbreviation": {
+          "example": "ARI",
+          "type": "string"
+        },
+        "city": {
+          "example": "Arizona",
+          "type": "string"
+        },
+        "fetched_at": {
+          "type": "string"
+        },
+        "id": {
+          "example": "18454",
+          "type": "string"
+        },
+        "leagues": {
+          "items": {
+            "$ref": "#/definitions/sportsbook.TeamLeagueRef"
+          },
+          "type": "array"
+        },
+        "name": {
+          "example": "ARI Cardinals",
+          "type": "string"
+        },
+        "primary_color": {
+          "example": "#97233F",
+          "type": "string"
+        },
+        "secondary_color": {
+          "example": "#000000",
+          "type": "string"
+        },
+        "short_name": {
+          "example": "Cardinals",
+          "type": "string"
+        },
+        "source_url": {
+          "type": "string"
+        },
+        "sport": {
+          "example": "football",
+          "type": "string"
+        },
+        "sport_id": {
+          "example": "3",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.TeamLeagueRef": {
+      "properties": {
+        "id": {
+          "example": "88808",
+          "type": "string"
+        },
+        "slug": {
+          "example": "nfl",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.TeamsResponse": {
+      "properties": {
+        "count": {
+          "type": "integer"
+        },
+        "fetched_at": {
+          "type": "string"
+        },
+        "league": {
+          "example": "nfl",
+          "type": "string"
+        },
+        "source_url": {
+          "type": "string"
+        },
+        "sport": {
+          "example": "football",
+          "type": "string"
+        },
+        "teams": {
+          "items": {
+            "$ref": "#/definitions/sportsbook.Team"
+          },
+          "type": "array"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.eventContextResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/sportsbook.EventContextResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.eventMarketsResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/sportsbook.EventMarketsResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.eventResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/sportsbook.EventResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.featuredLeaguesResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/sportsbook.FeaturedLeaguesResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.futuresResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/sportsbook.FuturesResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.leagueEventsResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/sportsbook.LeagueEventsResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.leaguesResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/sportsbook.LeaguesResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.liveResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/sportsbook.LiveResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.oddsResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/sportsbook.OddsResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.quickLinksResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/sportsbook.QuickLinksResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.teamResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/sportsbook.TeamDetailResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "sportsbook.teamsResponseDoc": {
+      "properties": {
+        "code": {
+          "example": 200,
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/definitions/sportsbook.TeamsResponse"
+        },
+        "msg": {
+          "example": "OK",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    }
+  },
+  "host": "api.crawlora.net",
+  "info": {
+    "contact": {
+      "email": "support@crawlora.net",
+      "name": "API Support",
+      "url": "https://crawlora.net"
+    },
+    "description": "Crawlora is a hosted web-data and SERP API: call documented REST endpoints and get normalized JSON instead of HTML to parse — across search/SERP, maps and local, e-commerce, app stores, social, media and finance. One API key; Crawlora runs the proxy rotation, headless browsers and parsing behind the scenes. Billed pay-on-success: charged only on a successful 2xx response, 1-10 credits per call, with a free tier of 2,000 credits per month and no card. A hosted MCP server (mcp.crawlora.net/mcp) exposes the same catalog as agent tools. Search endpoints accept `q` as a universal alias for whichever search-term parameter they document (`query`, `term`, `keyword`, or Amazon's `k`), so one parameter name works across the whole catalog; an explicitly supplied documented name always wins.",
+    "license": {
+      "name": "Crawlora Terms of Service",
+      "url": "https://crawlora.net/terms"
+    },
+    "termsOfService": "https://crawlora.net/terms",
+    "title": "Crawlora API",
+    "version": "1.2",
+    "x-logo": {
+      "altText": "Crawlora",
+      "backgroundColor": "#FFFFFF",
+      "url": "https://raw.githubusercontent.com/Crawlora-org/crawlora-mcp/main/assets/logo-400x400.png"
+    }
+  },
+  "paths": {
+    "/draftkings/casino/directory": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Returns the public Online Slots and How to Play Slots links from the DraftKings Casino homepage. Fetch the guide sections with draftkings_casino_slots_guide. It does not fetch game catalogs, promotions, winners, jackpots, or account data.",
+        "operationId": "draftkings-casino-directory",
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/casino.casinoDirectoryResponseDoc"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Casino slots directory",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/casino/slots-guide": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Returns the public slots guide's basic rules and responsible-play sections. Account setup, payments, promotions, and strategy sections are omitted. This is informational page content, not gambling advice.",
+        "operationId": "draftkings-casino-slots-guide",
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/casino.casinoSlotsGuideResponseDoc"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Casino slots guide",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/casino/slots/categories": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Lists public slot-category sections from the logged-out Casino configuration. It returns category labels and upstream IDs only; it does not return game listings, winners, jackpots, promotions, personal data, or jurisdiction eligibility.",
+        "operationId": "draftkings-casino-slots-categories",
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/casino.casinoSlotsCategoriesResponseDoc"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Casino slot categories",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/casino/slots/cleopatra-guide": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Returns written gameplay sections from DraftKings Casino's public Cleopatra tutorial. The image-only payout table and promotional recommendation/CTA sections are omitted. This is informational page content, not wagering advice.",
+        "operationId": "draftkings-casino-cleopatra-guide",
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/casino.casinoCleopatraGuideResponseDoc"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Cleopatra slot guide",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/casino/slots/wheel-of-fortune-guide": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Returns written gameplay instructions from DraftKings Casino's public Wheel of Fortune: Triple Extreme Spin tutorial. The video embed, demo-mode call to action, and jurisdiction-specific footer are omitted. This is informational content, not wagering advice.",
+        "operationId": "draftkings-casino-wheel-of-fortune-guide",
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/casino.casinoWheelOfFortuneGuideResponseDoc"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Wheel of Fortune slot guide",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/dfs/glossary": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Returns the public Daily Fantasy glossary terms and definitions from DraftKings' How to Play page. It does not access the contest lobby, player pool, or account data.",
+        "operationId": "draftkings-dfs-glossary",
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/dfs.dfsGlossaryResponseDoc"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Daily Fantasy glossary",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/dfs/guide": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Returns public contest-type summaries and sport landing-page links from DraftKings' Daily Fantasy Sports guide. Use draftkings_dfs_glossary for the page's public terminology definitions. This is a read-only guide directory; it does not access contests, lineups, player pools, or accounts. Availability and age limits vary by location.",
+        "operationId": "draftkings-dfs-guide",
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/dfs.dfsGuideResponseDoc"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Daily Fantasy guide",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/dfs/nfl-best-ball/featured-contests": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Lists the contest cards currently shown in DraftKings' public NFL Best Ball Featured Contests section, including displayed entry-fee and top-prize amounts and maximum entries. This is the landing-page selection, not the full contest lobby or a guarantee that a contest remains open. It does not follow tournament-detail links or return promotions, entries, lineups, or account data.",
+        "operationId": "draftkings-dfs-nfl-best-ball-featured-contests",
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/dfs.dfsNFLBestBallFeaturedContestsResponseDoc"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings NFL Best Ball featured contests",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/dfs/rules-and-scoring": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Returns the public Daily Fantasy rules and scoring overview plus visible sports and contest-style rules. Each rule includes upstream game-type IDs and sanitized scoring content. Hidden records, including XFL rules, are omitted; contests, players, prizes, lineups, and account data are not returned.",
+        "operationId": "draftkings-dfs-rules-and-scoring",
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/dfs.dfsRulesAndScoringResponseDoc"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings DFS Rules & Scoring",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/dfs/sports": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Returns the public US-DK sport catalog with exact sport codes and DraftKings' enabled/public-contests flags. The flags describe the source catalog, not caller-specific location eligibility. This endpoint does not access contests, lineups, prizes, or account data.",
+        "operationId": "draftkings-dfs-sports",
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/dfs.dfsSportsResponseDoc"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Daily Fantasy sports catalog",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/pick6/rules": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Returns public rule sections from the DraftKings Pick6 Rules and Scoring page plus child pages with verified detail routes. Unverified upstream links are omitted from the slug directory. It does not return player picks, projections, user entries, or location tokens.",
+        "operationId": "draftkings-pick6-rules",
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/pick6.pick6RulesResponseDoc"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Pick6 rules",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/pick6/rules/{slug}": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Returns public scoring and rule sections for one supported Pick6 sport/format page. Discover supported slugs with draftkings_pick6_rules. This endpoint does not return player picks, projections, user entries, or location tokens.",
+        "operationId": "draftkings-pick6-rule-page",
+        "parameters": [
+          {
+            "description": "Sport/format slug listed by draftkings_pick6_rules",
+            "enum": [
+              "nfl",
+              "nba",
+              "nhl",
+              "pga-full-tournament",
+              "pga-single-round",
+              "mlb",
+              "wnba",
+              "nascar",
+              "cfb",
+              "cbb",
+              "soccer",
+              "valorant",
+              "miscellaneous",
+              "league-of-legends",
+              "counter-strike",
+              "call-of-duty",
+              "nfl-season-long",
+              "nba-season-long"
+            ],
+            "in": "path",
+            "name": "slug",
+            "required": true,
+            "type": "string",
+            "x-example": "pga-single-round"
+          }
+        ],
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/pick6.pick6RuleDetailResponseDoc"
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Pick6 sport-specific rules",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/pick6/sports": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Returns the dated public Help Center snapshot of Pick6 sports and contest formats, with exact sport codes and links published by the Help Center, plus the CFB/CBB jurisdiction restriction. Product-page reachability is not verified. This directory does not return picks or projections and does not imply availability in the caller's location.",
+        "operationId": "draftkings-pick6-sports",
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/pick6.pick6SportsResponseDoc"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Pick6 sport directory",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/predictions/availability": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Returns the 52 region/status mappings shown on DraftKings Predictions' public availability map. Allowed `status` values: `all_markets_available`, `financial_markets_only`, `sports_markets_unavailable`, `no_markets_available`. This source map is not a complete legal eligibility matrix and does not separately classify all territories or tribal land. It does not read caller location or trading/account state.",
+        "operationId": "draftkings-predictions-availability",
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/predictions.predictionsAvailabilityResponseDoc"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Predictions availability map",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/predictions/categories": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Returns the public category and league navigation from the DraftKings Predictions homepage. It excludes market quotes, trade-slip selections, accounts, balances, promotions, and location data. Market availability varies by location and time; this endpoint is a navigation directory, not trading advice.",
+        "operationId": "draftkings-predictions-categories",
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/predictions.predictionsCategoriesResponseDoc"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Predictions categories",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/predictions/rules": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Lists public rulebook and settlement-source links from the DraftKings Predictions Rules and Settlements page. It does not fetch market data, quotes, trades, user state, or location context.",
+        "operationId": "draftkings-predictions-rules",
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/predictions.predictionsRulesResponseDoc"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Predictions rules and settlement sources",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/racing/race/{race_id}": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Returns public race-card details for one race ID from DraftKings Racing, including entries, horse identifiers, morning-line and live odds, and finish positions when posted. It excludes pools, probable payouts, bet-form IDs, real-time WebSocket requests, favorites, and participant personal names.",
+        "operationId": "draftkings-racing-race-info",
+        "parameters": [
+          {
+            "description": "Race ID from the public Racing schedule",
+            "in": "path",
+            "name": "race_id",
+            "required": true,
+            "type": "integer",
+            "x-example": 381519098
+          }
+        ],
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/racing.racingRaceInfoResponseDoc"
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Racing race card and results",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/racing/schedule": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Returns public race-card metadata from the DraftKings Racing homepage, including track, race number, scheduled post time, and status. Favorite-track and wager data are excluded.",
+        "operationId": "draftkings-racing-schedule",
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/racing.racingScheduleResponseDoc"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Racing schedule",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/racing/tracks": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Returns the public All Tracks directory with track type, status, schedule count, and country metadata. Favorite IDs, runner details, and wagering controls are excluded.",
+        "operationId": "draftkings-racing-tracks",
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/racing.racingTracksResponseDoc"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Racing tracks",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/sportsbook/event": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Returns one event's metadata (league id, sport id, teams, status, start time). `event_id` is a numeric DraftKings event identifier (find it from an event's DraftKings Sportsbook page, or from the `id` field of an event returned by /draftkings/sportsbook/odds). The returned `league_id` is accepted by /draftkings/sportsbook/odds and /draftkings/sportsbook/futures. This endpoint does not include betting markets/odds.",
+        "operationId": "draftkings-event",
+        "parameters": [
+          {
+            "description": "Numeric DraftKings event id",
+            "in": "query",
+            "name": "event_id",
+            "required": true,
+            "type": "string",
+            "x-example": "34240140"
+          }
+        ],
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/sportsbook.eventResponseDoc"
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Sportsbook event",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/sportsbook/event-context": {
+      "get": {
+        "description": "Returns public sport, league, and event navigation identifiers for a numeric DraftKings event id. Use it to associate an event with DraftKings Sportsbook's public sport and league navigation.",
+        "operationId": "draftkings-event-context",
+        "parameters": [
+          {
+            "description": "Numeric DraftKings event id",
+            "in": "query",
+            "name": "event_id",
+            "required": true,
+            "type": "string",
+            "x-example": "34522271"
+          }
+        ],
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/sportsbook.eventContextResponseDoc"
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Sportsbook event context",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/sportsbook/event-markets": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Returns one event's betting markets and selections for a specific market category. `event_id` is a numeric DraftKings event identifier (find it from the `id` field of an event returned by /draftkings/sportsbook/odds). `subcategory_id` selects the market category (e.g. game lines, a player-prop category, an alternate-line category) -- find one from the `subcategory_id` field on a market returned by /draftkings/sportsbook/odds. An empty `markets` list is a valid response when the category has no markets currently posted for this event.",
+        "operationId": "draftkings-event-markets",
+        "parameters": [
+          {
+            "description": "Numeric DraftKings event id",
+            "in": "query",
+            "name": "event_id",
+            "required": true,
+            "type": "string",
+            "x-example": "34497667"
+          },
+          {
+            "description": "Numeric DraftKings market subcategory id",
+            "in": "query",
+            "name": "subcategory_id",
+            "required": true,
+            "type": "string",
+            "x-example": "6354"
+          }
+        ],
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/sportsbook.eventMarketsResponseDoc"
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Sportsbook event markets",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/sportsbook/featured-leagues": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Returns public DraftKings Sportsbook leagues currently marked as featured in its sport navigation. Each item includes its numeric `id`, capability `tags`, live-offer status, and upstream featured ordering. Use the `id` as `league_id` with /draftkings/sportsbook/odds and /draftkings/sportsbook/futures.",
+        "operationId": "draftkings-featured-leagues",
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/sportsbook.featuredLeaguesResponseDoc"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Sportsbook featured leagues",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/sportsbook/futures": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Returns league-level futures markets and selections for a specific DraftKings market category. `league_id` is a numeric DraftKings league identifier and `subcategory_id` is a numeric futures category identifier. An empty `events` list is a valid response when the category has no markets currently posted for that league.",
+        "operationId": "draftkings-futures",
+        "parameters": [
+          {
+            "description": "Numeric DraftKings league id",
+            "in": "query",
+            "name": "league_id",
+            "required": true,
+            "type": "string",
+            "x-example": "84240"
+          },
+          {
+            "description": "Numeric DraftKings futures market subcategory id",
+            "in": "query",
+            "name": "subcategory_id",
+            "required": true,
+            "type": "string",
+            "x-example": "17279"
+          }
+        ],
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/sportsbook.futuresResponseDoc"
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Sportsbook futures",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/sportsbook/league-events": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Returns a DraftKings Sportsbook league's current public event directory, including event IDs, teams or other participants, start times, status, and public availability tags. Supply a numeric `league_id` from /draftkings/sportsbook/leagues, /draftkings/sportsbook/quick-links, /draftkings/sportsbook/featured-leagues, or /draftkings/sportsbook/event. This endpoint does not include betting markets or odds.",
+        "operationId": "draftkings-league-events",
+        "parameters": [
+          {
+            "description": "Numeric DraftKings league id",
+            "in": "query",
+            "name": "league_id",
+            "required": true,
+            "type": "string",
+            "x-example": "84240"
+          }
+        ],
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/sportsbook.leagueEventsResponseDoc"
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Sportsbook league event directory",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/sportsbook/leagues": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Returns DraftKings Sportsbook's current public sport and league directory. Each league `id` is accepted as `league_id` by /draftkings/sportsbook/odds and /draftkings/sportsbook/futures.",
+        "operationId": "draftkings-leagues",
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/sportsbook.leaguesResponseDoc"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Sportsbook sports and leagues",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/sportsbook/live": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Returns the live events currently shown by DraftKings Sportsbook, including score state, period, primary markets, and market categories that can be used with /draftkings/sportsbook/event-markets. An empty `events` list is valid when DraftKings has no live events at request time.",
+        "operationId": "draftkings-live",
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/sportsbook.liveResponseDoc"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Sportsbook live events",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/sportsbook/odds": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Returns the primary betting markets (moneyline, spread, total) for every upcoming event in a DraftKings Sportsbook league. `league_id` is a numeric DraftKings league identifier (find it from a league's DraftKings Sportsbook page). An empty `events` list is a valid response when nothing is currently scheduled.",
+        "operationId": "draftkings-odds",
+        "parameters": [
+          {
+            "description": "Numeric DraftKings league id",
+            "in": "query",
+            "name": "league_id",
+            "required": true,
+            "type": "string",
+            "x-example": "84240"
+          }
+        ],
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/sportsbook.oddsResponseDoc"
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Sportsbook odds",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/sportsbook/quick-links": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Returns the ordered league shortcuts currently prioritized on DraftKings Sportsbook's public home page. Each item includes a numeric `league_id` accepted by /draftkings/sportsbook/odds and /draftkings/sportsbook/futures.",
+        "operationId": "draftkings-quick-links",
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/sportsbook.quickLinksResponseDoc"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Sportsbook quick links",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/sportsbook/team": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Returns stable team metadata embedded in a public DraftKings Sportsbook team page. Supply `team_id`, `sport`, and `slug` from an item returned by /draftkings/sportsbook/teams. Allowed `sport` values: `football`, `hockey`, `basketball`, `baseball`.",
+        "operationId": "draftkings-team",
+        "parameters": [
+          {
+            "description": "Numeric DraftKings team id",
+            "in": "query",
+            "name": "team_id",
+            "required": true,
+            "type": "string",
+            "x-example": "18454"
+          },
+          {
+            "description": "Sport: football, hockey, basketball, baseball",
+            "enum": [
+              "football",
+              "hockey",
+              "basketball",
+              "baseball"
+            ],
+            "in": "query",
+            "name": "sport",
+            "required": true,
+            "type": "string",
+            "x-example": "football"
+          },
+          {
+            "description": "Lowercase DraftKings team slug",
+            "in": "query",
+            "name": "slug",
+            "required": true,
+            "type": "string",
+            "x-example": "arizona-cardinals"
+          }
+        ],
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/sportsbook.teamResponseDoc"
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Sportsbook team",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    },
+    "/draftkings/sportsbook/teams": {
+      "get": {
+        "consumes": [
+          "application/json"
+        ],
+        "description": "Returns the teams listed on DraftKings Sportsbook's public Teams page for one league. Allowed `league` values: `nfl`, `nhl`, `nba`, `cbb`, `mlb`, `cfb`.",
+        "operationId": "draftkings-teams",
+        "parameters": [
+          {
+            "description": "League: nfl, nhl, nba, cbb, mlb, cfb",
+            "enum": [
+              "nfl",
+              "nhl",
+              "nba",
+              "cbb",
+              "mlb",
+              "cfb"
+            ],
+            "in": "query",
+            "name": "league",
+            "required": true,
+            "type": "string",
+            "x-example": "nfl"
+          }
+        ],
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/sportsbook.teamsResponseDoc"
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "schema": {
+              "$ref": "#/definitions/app.Response"
+            }
+          }
+        },
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "summary": "DraftKings Sportsbook league teams",
+        "tags": [
+          "draftkings"
+        ]
+      }
+    }
+  },
+  "schemes": [
+    "https"
+  ],
+  "securityDefinitions": {
+    "ApiKeyAuth": {
+      "in": "header",
+      "name": "x-api-key",
+      "type": "apiKey"
+    }
+  },
+  "swagger": "2.0",
+  "tags": [
+    {
+      "name": "draftkings"
+    }
+  ]
+}
