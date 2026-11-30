@@ -9,7 +9,7 @@ import {
 
 export class DraftKingsClient extends CrawloraClient {
   constructor(options = {}) {
-    super({ ...options, userAgent: options.userAgent ?? "crawlora-draftkings-js/0.1.0" });
+    super({ ...options, userAgent: options.userAgent ?? "crawlora-draftkings-js/0.2.0" });
     this["casinoDirectory"] = (...args) => this.request("draftkings-casino-directory", ...args);
     this["casinoSlotsGuide"] = (...args) => this.request("draftkings-casino-slots-guide", ...args);
     this["casinoSlotsCategories"] = (...args) => this.request("draftkings-casino-slots-categories", ...args);
@@ -53,5 +53,5 @@ export {
   CrawloraServerError
 };
 export { groups, operations, operationCount, OperationIds } from "./operations.js";
-export const VERSION = "0.1.0";
+export const VERSION = "0.2.0";
 export default DraftKingsClient;

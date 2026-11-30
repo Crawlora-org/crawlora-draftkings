@@ -1,6 +1,6 @@
 {
   "name": "@crawlora-org/draftkings",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Crawlora DraftKings API client with 31 endpoints for public sportsbook, racing, daily fantasy, Pick6, casino, and prediction-market catalogues",
   "homepage": "https://crawlora.net/?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=draftkings-javascript-homepage",
   "bugs": { "url": "https://github.com/Crawlora-org/crawlora-draftkings/issues" },

@@ -6,10 +6,10 @@ from .operations import OPERATION_COUNT, OPERATION_IDS, PLATFORM
 
 Client = DraftKingsClient
 AsyncClient = AsyncDraftKingsClient
-__version__ = '0.1.0'
+__version__ = '0.2.0'
 DISPLAY_NAME = 'DraftKings'
 PLATFORM = 'draftkings'
-CONTRACT_REVISION = 'sha256:f4817e7899b56fc4f7df76f94381f3230c79e929106b25556127c474c0ae5e14'
+CONTRACT_REVISION = 'sha256:014229576ba3c74751e3381478fb8da30081cd0d1c514894b0ca83eb56dc23bc'
 
 __all__ = [
     "DraftKingsClient", "AsyncDraftKingsClient", "Client", "AsyncClient",

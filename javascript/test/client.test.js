@@ -26,7 +26,7 @@ test("serializes required query/path values, adds API key and platform User-Agen
   await client.request("draftkings-pick6-rule-page", {"slug": "nfl"});
   assert.match(seen.url, /\/draftkings\/pick6\/rules\/[^/]+/);
   assert.equal(seen.headers["x-api-key"], "secret");
-  assert.equal(seen.headers["user-agent"], "crawlora-draftkings-js/0.1.0");
+  assert.equal(seen.headers["user-agent"], "crawlora-draftkings-js/0.2.0");
 });
 
 test("allows caller User-Agent override and response text mode", async () => {

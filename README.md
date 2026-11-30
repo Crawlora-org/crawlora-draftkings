@@ -8,7 +8,7 @@ Official Crawlora client packages for the hosted DraftKings API. Access 31 API e
 - Python: [`crawlora-draftkings`](python/README.md)
 - Go: [`github.com/Crawlora-org/crawlora-draftkings`](go.mod)
 - Ruby: [`crawlora-draftkings`](ruby/README.md)
-- Java: [`net.crawlora:crawlora-draftkings:0.1.0`](java/README.md)
+- Java: [`net.crawlora:crawlora-draftkings:0.2.0`](java/README.md)
 - PHP: [`crawlora/draftkings`](php/README.md)
 - Rust: [`crawlora-draftkings`](rust/README.md)
 

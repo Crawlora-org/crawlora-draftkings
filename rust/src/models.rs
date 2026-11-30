@@ -24,6 +24,12 @@ pub struct ModelCasinoCasinoCleopatraGuideResponse {
     )]
     pub fetched_at: Option<String>,
     #[serde(
+        rename = "other_sections",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
+    pub other_sections: Option<Vec<ModelCasinoCasinoSlotsGuideSection>>,
+    #[serde(
         rename = "section_count",
         default,
         skip_serializing_if = "Option::is_none"
@@ -128,6 +134,12 @@ pub struct ModelCasinoCasinoSlotsGuideResponse {
     )]
     pub fetched_at: Option<String>,
     #[serde(
+        rename = "other_sections",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
+    pub other_sections: Option<Vec<ModelCasinoCasinoSlotsGuideSection>>,
+    #[serde(
         rename = "section_count",
         default,
         skip_serializing_if = "Option::is_none"
@@ -147,6 +159,8 @@ pub struct ModelCasinoCasinoSlotsGuideResponse {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelCasinoCasinoSlotsGuideSection {
+    #[serde(rename = "id", default, skip_serializing_if = "Option::is_none")]
+    pub id: Option<String>,
     #[serde(rename = "text", default, skip_serializing_if = "Option::is_none")]
     pub text: Option<String>,
     #[serde(rename = "title", default, skip_serializing_if = "Option::is_none")]
@@ -163,6 +177,12 @@ pub struct ModelCasinoCasinoWheelOfFortuneGuideResponse {
         skip_serializing_if = "Option::is_none"
     )]
     pub fetched_at: Option<String>,
+    #[serde(
+        rename = "other_sections",
+        default,
+        skip_serializing_if = "Option::is_none"
+    )]
+    pub other_sections: Option<Vec<ModelCasinoCasinoSlotsGuideSection>>,
     #[serde(
         rename = "section_count",
         default,
@@ -1119,6 +1139,8 @@ pub struct ModelRacingRacingHorse {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelRacingRacingRace {
+    #[serde(rename = "extras", default, skip_serializing_if = "Option::is_none")]
+    pub extras: Option<serde_json::Value>,
     #[serde(
         rename = "post_time_utc",
         default,
@@ -1159,6 +1181,8 @@ pub struct ModelRacingRacingRaceCard {
         skip_serializing_if = "Option::is_none"
     )]
     pub entry_count: Option<i64>,
+    #[serde(rename = "extras", default, skip_serializing_if = "Option::is_none")]
+    pub extras: Option<serde_json::Value>,
     #[serde(
         rename = "has_changes",
         default,
@@ -1233,6 +1257,8 @@ pub struct ModelRacingRacingRaceCard {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelRacingRacingRaceEntry {
+    #[serde(rename = "extras", default, skip_serializing_if = "Option::is_none")]
+    pub extras: Option<serde_json::Value>,
     #[serde(
         rename = "finish_position",
         default,
@@ -1283,6 +1309,8 @@ pub struct ModelRacingRacingRaceEntry {
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct ModelRacingRacingRaceInfoResponse {
+    #[serde(rename = "extras", default, skip_serializing_if = "Option::is_none")]
+    pub extras: Option<serde_json::Value>,
     #[serde(
         rename = "fetched_at",
         default,
@@ -1319,6 +1347,8 @@ pub struct ModelRacingRacingRaceTrack {
         skip_serializing_if = "Option::is_none"
     )]
     pub country_code: Option<String>,
+    #[serde(rename = "extras", default, skip_serializing_if = "Option::is_none")]
+    pub extras: Option<serde_json::Value>,
     #[serde(rename = "id", default, skip_serializing_if = "Option::is_none")]
     pub id: Option<String>,
     #[serde(rename = "name", default, skip_serializing_if = "Option::is_none")]
@@ -1333,6 +1363,8 @@ pub struct ModelRacingRacingRaceTrack {
 pub struct ModelRacingRacingScheduleResponse {
     #[serde(rename = "count", default, skip_serializing_if = "Option::is_none")]
     pub count: Option<i64>,
+    #[serde(rename = "extras", default, skip_serializing_if = "Option::is_none")]
+    pub extras: Option<serde_json::Value>,
     #[serde(
         rename = "fetched_at",
         default,
@@ -1363,6 +1395,8 @@ pub struct ModelRacingRacingTrack {
         skip_serializing_if = "Option::is_none"
     )]
     pub country_code: Option<String>,
+    #[serde(rename = "extras", default, skip_serializing_if = "Option::is_none")]
+    pub extras: Option<serde_json::Value>,
     #[serde(rename = "id", default, skip_serializing_if = "Option::is_none")]
     pub id: Option<String>,
     #[serde(
@@ -1397,6 +1431,8 @@ pub struct ModelRacingRacingTrack {
 pub struct ModelRacingRacingTracksResponse {
     #[serde(rename = "count", default, skip_serializing_if = "Option::is_none")]
     pub count: Option<i64>,
+    #[serde(rename = "extras", default, skip_serializing_if = "Option::is_none")]
+    pub extras: Option<serde_json::Value>,
     #[serde(
         rename = "fetched_at",
         default,

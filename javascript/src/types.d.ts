@@ -337,6 +337,7 @@ export interface ModelRacingRacingTracksResponseDoc {
 
 export interface ModelRacingRacingTracksResponse {
   "count"?: number;
+  "extras"?: Record<string, unknown>;
   "fetched_at"?: string;
   "source_url"?: string;
   "tracks"?: Array<ModelRacingRacingTrack>;
@@ -346,6 +347,7 @@ export interface ModelRacingRacingTrack {
   "active"?: boolean;
   "code"?: string;
   "country_code"?: string;
+  "extras"?: Record<string, unknown>;
   "id"?: string;
   "live_stream_state"?: string;
   "name"?: string;
@@ -363,12 +365,14 @@ export interface ModelRacingRacingScheduleResponseDoc {
 
 export interface ModelRacingRacingScheduleResponse {
   "count"?: number;
+  "extras"?: Record<string, unknown>;
   "fetched_at"?: string;
   "races"?: Array<ModelRacingRacingRace>;
   "source_url"?: string;
 }
 
 export interface ModelRacingRacingRace {
+  "extras"?: Record<string, unknown>;
   "post_time_utc"?: string;
   "race_id"?: string;
   "race_number"?: number;
@@ -384,6 +388,7 @@ export interface ModelRacingRacingRaceInfoResponseDoc {
 }
 
 export interface ModelRacingRacingRaceInfoResponse {
+  "extras"?: Record<string, unknown>;
   "fetched_at"?: string;
   "is_historic"?: boolean;
   "race"?: ModelRacingRacingRaceCard;
@@ -394,6 +399,7 @@ export interface ModelRacingRacingRaceInfoResponse {
 export interface ModelRacingRacingRaceTrack {
   "code"?: string;
   "country_code"?: string;
+  "extras"?: Record<string, unknown>;
   "id"?: string;
   "name"?: string;
   "type"?: string;
@@ -403,6 +409,7 @@ export interface ModelRacingRacingRaceCard {
   "distance"?: string;
   "entries"?: Array<ModelRacingRacingRaceEntry>;
   "entry_count"?: number;
+  "extras"?: Record<string, unknown>;
   "has_changes"?: boolean;
   "has_results"?: boolean;
   "id"?: string;
@@ -422,6 +429,7 @@ export interface ModelRacingRacingRaceCard {
 }
 
 export interface ModelRacingRacingRaceEntry {
+  "extras"?: Record<string, unknown>;
   "finish_position"?: number;
   "horse"?: ModelRacingRacingHorse;
   "live_odds"?: string;
@@ -731,12 +739,14 @@ export interface ModelCasinoCasinoWheelOfFortuneGuideResponseDoc {
 
 export interface ModelCasinoCasinoWheelOfFortuneGuideResponse {
   "fetched_at"?: string;
+  "other_sections"?: Array<ModelCasinoCasinoSlotsGuideSection>;
   "section_count"?: number;
   "sections"?: Array<ModelCasinoCasinoSlotsGuideSection>;
   "source_url"?: string;
 }
 
 export interface ModelCasinoCasinoSlotsGuideSection {
+  "id"?: string;
   "text"?: string;
   "title"?: string;
 }
@@ -749,6 +759,7 @@ export interface ModelCasinoCasinoCleopatraGuideResponseDoc {
 
 export interface ModelCasinoCasinoCleopatraGuideResponse {
   "fetched_at"?: string;
+  "other_sections"?: Array<ModelCasinoCasinoSlotsGuideSection>;
   "section_count"?: number;
   "sections"?: Array<ModelCasinoCasinoSlotsGuideSection>;
   "source_url"?: string;
@@ -781,6 +792,7 @@ export interface ModelCasinoCasinoSlotsGuideResponseDoc {
 
 export interface ModelCasinoCasinoSlotsGuideResponse {
   "fetched_at"?: string;
+  "other_sections"?: Array<ModelCasinoCasinoSlotsGuideSection>;
   "section_count"?: number;
   "sections"?: Array<ModelCasinoCasinoSlotsGuideSection>;
   "source_url"?: string;

@@ -362,6 +362,7 @@ ModelRacingRacingTracksResponseDoc = TypedDict('ModelRacingRacingTracksResponseD
 
 ModelRacingRacingTracksResponse = TypedDict('ModelRacingRacingTracksResponse', {
     'count': NotRequired[int],
+    'extras': NotRequired[dict[str, Any]],
     'fetched_at': NotRequired[str],
     'source_url': NotRequired[str],
     'tracks': NotRequired[list[ModelRacingRacingTrack]],
@@ -371,6 +372,7 @@ ModelRacingRacingTrack = TypedDict('ModelRacingRacingTrack', {
     'active': NotRequired[bool],
     'code': NotRequired[str],
     'country_code': NotRequired[str],
+    'extras': NotRequired[dict[str, Any]],
     'id': NotRequired[str],
     'live_stream_state': NotRequired[str],
     'name': NotRequired[str],
@@ -388,12 +390,14 @@ ModelRacingRacingScheduleResponseDoc = TypedDict('ModelRacingRacingScheduleRespo
 
 ModelRacingRacingScheduleResponse = TypedDict('ModelRacingRacingScheduleResponse', {
     'count': NotRequired[int],
+    'extras': NotRequired[dict[str, Any]],
     'fetched_at': NotRequired[str],
     'races': NotRequired[list[ModelRacingRacingRace]],
     'source_url': NotRequired[str],
 }, total=False)
 
 ModelRacingRacingRace = TypedDict('ModelRacingRacingRace', {
+    'extras': NotRequired[dict[str, Any]],
     'post_time_utc': NotRequired[str],
     'race_id': NotRequired[str],
     'race_number': NotRequired[int],
@@ -409,6 +413,7 @@ ModelRacingRacingRaceInfoResponseDoc = TypedDict('ModelRacingRacingRaceInfoRespo
 }, total=False)
 
 ModelRacingRacingRaceInfoResponse = TypedDict('ModelRacingRacingRaceInfoResponse', {
+    'extras': NotRequired[dict[str, Any]],
     'fetched_at': NotRequired[str],
     'is_historic': NotRequired[bool],
     'race': NotRequired[ModelRacingRacingRaceCard],
@@ -419,6 +424,7 @@ ModelRacingRacingRaceInfoResponse = TypedDict('ModelRacingRacingRaceInfoResponse
 ModelRacingRacingRaceTrack = TypedDict('ModelRacingRacingRaceTrack', {
     'code': NotRequired[str],
     'country_code': NotRequired[str],
+    'extras': NotRequired[dict[str, Any]],
     'id': NotRequired[str],
     'name': NotRequired[str],
     'type': NotRequired[str],
@@ -428,6 +434,7 @@ ModelRacingRacingRaceCard = TypedDict('ModelRacingRacingRaceCard', {
     'distance': NotRequired[str],
     'entries': NotRequired[list[ModelRacingRacingRaceEntry]],
     'entry_count': NotRequired[int],
+    'extras': NotRequired[dict[str, Any]],
     'has_changes': NotRequired[bool],
     'has_results': NotRequired[bool],
     'id': NotRequired[str],
@@ -447,6 +454,7 @@ ModelRacingRacingRaceCard = TypedDict('ModelRacingRacingRaceCard', {
 }, total=False)
 
 ModelRacingRacingRaceEntry = TypedDict('ModelRacingRacingRaceEntry', {
+    'extras': NotRequired[dict[str, Any]],
     'finish_position': NotRequired[int],
     'horse': NotRequired[ModelRacingRacingHorse],
     'live_odds': NotRequired[str],
@@ -756,12 +764,14 @@ ModelCasinoCasinoWheelOfFortuneGuideResponseDoc = TypedDict('ModelCasinoCasinoWh
 
 ModelCasinoCasinoWheelOfFortuneGuideResponse = TypedDict('ModelCasinoCasinoWheelOfFortuneGuideResponse', {
     'fetched_at': NotRequired[str],
+    'other_sections': NotRequired[list[ModelCasinoCasinoSlotsGuideSection]],
     'section_count': NotRequired[int],
     'sections': NotRequired[list[ModelCasinoCasinoSlotsGuideSection]],
     'source_url': NotRequired[str],
 }, total=False)
 
 ModelCasinoCasinoSlotsGuideSection = TypedDict('ModelCasinoCasinoSlotsGuideSection', {
+    'id': NotRequired[str],
     'text': NotRequired[str],
     'title': NotRequired[str],
 }, total=False)
@@ -774,6 +784,7 @@ ModelCasinoCasinoCleopatraGuideResponseDoc = TypedDict('ModelCasinoCasinoCleopat
 
 ModelCasinoCasinoCleopatraGuideResponse = TypedDict('ModelCasinoCasinoCleopatraGuideResponse', {
     'fetched_at': NotRequired[str],
+    'other_sections': NotRequired[list[ModelCasinoCasinoSlotsGuideSection]],
     'section_count': NotRequired[int],
     'sections': NotRequired[list[ModelCasinoCasinoSlotsGuideSection]],
     'source_url': NotRequired[str],
@@ -806,6 +817,7 @@ ModelCasinoCasinoSlotsGuideResponseDoc = TypedDict('ModelCasinoCasinoSlotsGuideR
 
 ModelCasinoCasinoSlotsGuideResponse = TypedDict('ModelCasinoCasinoSlotsGuideResponse', {
     'fetched_at': NotRequired[str],
+    'other_sections': NotRequired[list[ModelCasinoCasinoSlotsGuideSection]],
     'section_count': NotRequired[int],
     'sections': NotRequired[list[ModelCasinoCasinoSlotsGuideSection]],
     'source_url': NotRequired[str],

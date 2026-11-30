@@ -26,7 +26,7 @@ final class Client
     private ?\Closure $transport;
 
     public const PLATFORM = 'draftkings';
-    public const VERSION = '0.1.0';
+    public const VERSION = '0.2.0';
     public const OPERATION_COUNT = 31;
     public const OPERATION_IDS = ["draftkings-casino-cleopatra-guide", "draftkings-casino-directory", "draftkings-casino-slots-categories", "draftkings-casino-slots-guide", "draftkings-casino-wheel-of-fortune-guide", "draftkings-dfs-glossary", "draftkings-dfs-guide", "draftkings-dfs-nfl-best-ball-featured-contests", "draftkings-dfs-rules-and-scoring", "draftkings-dfs-sports", "draftkings-event", "draftkings-event-context", "draftkings-event-markets", "draftkings-featured-leagues", "draftkings-futures", "draftkings-league-events", "draftkings-leagues", "draftkings-live", "draftkings-odds", "draftkings-pick6-rule-page", "draftkings-pick6-rules", "draftkings-pick6-sports", "draftkings-predictions-availability", "draftkings-predictions-categories", "draftkings-predictions-rules", "draftkings-quick-links", "draftkings-racing-race-info", "draftkings-racing-schedule", "draftkings-racing-tracks", "draftkings-team", "draftkings-teams"];
 
@@ -57,7 +57,7 @@ JSON, true, 512, JSON_THROW_ON_ERROR);
         $url = $this->buildUrl($operation, $params);
         $headers = [
             'x-api-key: ' . $this->apiKey,
-            'User-Agent: crawlora-draftkings-php/0.1.0',
+            'User-Agent: crawlora-draftkings-php/0.2.0',
             'Accept: ' . (in_array('text/plain', $operation['produces'], true) ? 'application/json, text/plain' : 'application/json'),
         ];
         if ($payload !== null) {
