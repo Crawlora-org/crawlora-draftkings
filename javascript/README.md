@@ -3,6 +3,8 @@
 JavaScript and TypeScript client for Crawlora's hosted DraftKings API.
 It exposes 31 API endpoints for public sportsbook, racing, daily fantasy, Pick6, casino, and prediction-market catalogues through [Crawlora](https://crawlora.net/?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=draftkings-javascript-homepage). It does not run a browser or scrape DraftKings locally. A Crawlora account and `CRAWLORA_API_KEY` are required, and API use is billed under your Crawlora account. Crawlora is independent from and not endorsed by DraftKings or its owners.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=draftkings-javascript-playground) · [Sign up](https://crawlora.net/signup?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=draftkings-javascript-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=draftkings-javascript-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=draftkings-javascript-pricing)
+
 ## Install
 
 ```sh

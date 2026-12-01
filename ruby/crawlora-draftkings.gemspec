@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-draftkings"
   spec.version = Crawlora::Draftkings::VERSION
   spec.summary = "DraftKings API client for Crawlora (31 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted DraftKings API. Covers public sportsbook, racing, daily fantasy, Pick6, casino, and prediction-market catalogues across 31 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted DraftKings API. Access public sportsbook, racing, daily fantasy, Pick6, casino, and prediction-market catalogues. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"

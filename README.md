@@ -2,6 +2,8 @@
 
 Official Crawlora client packages for the hosted DraftKings API. Access 31 API endpoints covering public sportsbook, racing, daily fantasy, Pick6, casino, and prediction-market catalogues from JavaScript/TypeScript, Python, Go, Ruby, Java, PHP, and Rust. These clients call Crawlora's hosted API; they do not scrape DraftKings locally. Requests use your Crawlora account and `CRAWLORA_API_KEY`; service usage follows your account billing plan. Crawlora is independent from and not affiliated with or endorsed by DraftKings or its owners.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=github&utm_medium=referral&utm_campaign=platform-clients&utm_content=draftkings-repository-playground) · [Sign up](https://crawlora.net/signup?utm_source=github&utm_medium=referral&utm_campaign=platform-clients&utm_content=draftkings-repository-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=github&utm_medium=referral&utm_campaign=platform-clients&utm_content=draftkings-repository-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=github&utm_medium=referral&utm_campaign=platform-clients&utm_content=draftkings-repository-pricing)
+
 ## Language packages
 
 - JavaScript / TypeScript: [`@crawlora-org/draftkings`](javascript/README.md)

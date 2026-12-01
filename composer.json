@@ -1,6 +1,6 @@
 {
   "name": "crawlora/draftkings",
-  "description": "Crawlora DraftKings API client with 31 endpoints for public sportsbook, racing, daily fantasy, Pick6, casino, and prediction-market catalogues",
+  "description": "PHP client for Crawlora's hosted DraftKings API. Access public sportsbook, racing, daily fantasy, Pick6, casino, and prediction-market catalogues.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -41,6 +41,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=draftkings-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-draftkings",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=draftkings-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-draftkings/blob/main/php/README.md"
   }
 }

@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "crawlora-draftkings"
 version = "0.2.0"
-description = "Crawlora DraftKings API client with 31 endpoints for public sportsbook, racing, daily fantasy, Pick6, casino, and prediction-market catalogues"
+description = "Python client for Crawlora's hosted DraftKings API. Access public sportsbook, racing, daily fantasy, Pick6, casino, and prediction-market catalogues."
 readme = "README.md"
 keywords = ["crawlora", "api-client", "sdk", "web-scraping", "scraping-api", "draftkings", "draftkings-api", "draftkings-scraper", "draftkings-data", "draftkings-public-sportsbook", "draftkings-racing", "draftkings-daily-fantasy", "draftkings-pick6", "draftkings-casino", "draftkings-prediction-market-catalogues"]
 requires-python = ">=3.10"
